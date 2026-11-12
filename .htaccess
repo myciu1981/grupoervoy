@@ -18,6 +18,11 @@
   # stara wersja polska siedziala pod /pl/ - od v2 polski jest domyslny pod /
   RewriteRule ^pl(/.*)?$ https://ervoy.mx/ [R=301,L]
 
+  # dzial Zasoby w bazie wiedzy zostal rozbity na Targi i Slownik (12.11.2026) - stare adresy -> targi
+  RewriteRule ^baza-wiedzy/zasoby/?$ https://ervoy.mx/baza-wiedzy/targi/ [R=301,L]
+  RewriteRule ^es/conocimiento/recursos/?$ https://ervoy.mx/es/conocimiento/ferias/ [R=301,L]
+  RewriteRule ^en/knowledge/resources/?$ https://ervoy.mx/en/knowledge/trade-shows/ [R=301,L]
+
   # Strona glowna: kto wchodzi wprost na ervoy.mx, trafia na wersje wg jezyka przegladarki.
   # Polski zostaje pod /, hiszpanski z Meksyku (es-MX, es-419 albo samo es) -> /es/, kazdy inny -> /en/.
   # Pomijamy roboty (Google i Bing musza widziec wszystkie wersje, zwykle nie wysylaja Accept-Language),

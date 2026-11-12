@@ -177,16 +177,15 @@ def page_title(title):
 
 
 def fairs(L, today=None):
-    """Wiersze kalendarza targów. Imprezy, które już się skończyły, są pomijane -
-    termin czytamy z wersji polskiej, bo numeracja targów jest wspólna dla języków."""
+    """Wiersze kalendarza targów: nadchodzące (wg daty końca) i minione (od najnowszych).
+    Termin czytamy z wersji polskiej, bo numeracja targów jest wspólna dla języków. Data końca trafia
+    też do atrybutu data-end, żeby site.js przenosił do minionych imprezy zakończone już po zbudowaniu strony."""
     today = today or date.today()
-    rows, cats = [], {}
+    rows, past, cats = [], [], {}
     n = 0
     while f'zas.targi.{n + 1}.nazwa' in L.d:
         n += 1
         end = fair_end(pl_content().get(f'zas.targi.{n}.termin', ''))
-        if end and end < today:
-            continue
         g = lambda f: L.d.get(f'zas.targi.{n}.{f}', '')  # noqa: E731
         termin = g('termin')
         m = re.match(r'^(.*?)\s+(20\d\d.*)$', termin)
@@ -196,12 +195,14 @@ def fairs(L, today=None):
         for tg in tags:
             cats.setdefault(slug(tg), tg)
         url = g('link')
-        rows.append(dict(name=g('nazwa'), url=url, host=re.sub(r'^https?://(www\.)?', '', url).rstrip('/'),
+        (past if end and end < today else rows).append(dict(end=end.isoformat() if end else '', name=g('nazwa'), url=url, host=re.sub(r'^https?://(www\.)?', '', url).rstrip('/'),
                          d1=d1, d2=d2, city=city, venue=venue, tags=tags, cat_keys=' '.join(slug(x) for x in tags),
                          desc=g('opis'), rec=g('polecamy').strip().lower() in ('tak', 'sí', 'si', 'yes')))
-    order = [r['city'] for r in rows]
+    rows.sort(key=lambda r: r['end'] or '9999')  # imprezy bez dnia (np. 'maj 2027') trafiają na koniec miesiąca
+    past.sort(key=lambda r: r['end'], reverse=True)
+    order = [r['city'] for r in rows + past]
     cities = sorted(set(order), key=lambda c: (-order.count(c), c))
-    return rows, sorted([dict(key=k, label=v) for k, v in cats.items()], key=lambda c: slug(c['label'])), cities
+    return rows, past, sorted([dict(key=k, label=v) for k, v in cats.items()], key=lambda c: slug(c['label'])), cities
 
 
 def glossary(L):
@@ -275,7 +276,7 @@ def build(langs):
     shutil.copy(js, OUT / 'assets' / f'site.{js_hash}.js')
     for f in (SRC / 'static').glob('*.svg'):
         shutil.copy(f, OUT / 'assets' / f.name)
-    for f in ['smb-mx.png', 'polaca-foods.png', 'smb-mx-icon.svg', 'polaca-foods-sygnet.png', 'og-image.png']:
+    for f in ['smb-mx.svg', 'polaca-foods.png', 'navium.png', 'smb-mx-icon.svg', 'polaca-foods-sygnet.png', 'navium-sygnet.png', 'og-image.png']:
         shutil.copy(REPO / 'assets' / f, OUT / 'assets' / f)
     for f in ['favicon.svg', 'favicon.ico', 'favicon-32x32.png', 'apple-touch-icon.png', 'google0df9b290c98199fd.html']:
         shutil.copy(REPO / f, OUT / f)
@@ -324,8 +325,12 @@ def build(langs):
 
         kb = L.url('wiedza')
         kb_crumb = [dict(label=L.t('menu.baza-wiedzy'), href=kb)]
+        upcoming_fairs, past_fairs, fair_cats, fair_cities = fairs(L)
+        gl_groups, gl_intro = glossary(L)
+        # działy bazy wiedzy: targi i słownik mają własne zakładki (dawniej oba w dziale Zasoby)
         tabs = lambda cur: [dict(label=L.t(f'wiedza.dzial.{i}.nazwa'), href=L.url(k), count=n, current=k == cur)  # noqa: E731
-                            for i, (k, n) in enumerate([('wiedza', len(ARTICLES)), ('wiedza.akt', len(UPDATES)), ('wiedza.zas', len(RESOURCES))], 1)]
+                            for i, (k, n) in enumerate([('wiedza', len(ARTICLES)), ('wiedza.akt', len(UPDATES)),
+                                                        ('zas.targi', len(upcoming_fairs)), ('zas.slownik', sum(len(g) for _, g in gl_groups))], 1)]
 
         org = {'@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID, 'name': 'ERVOY',
                'legalName': 'GRUPO VOES, S.A. de C.V.', 'url': SITE + L.url('home'),
@@ -336,14 +341,15 @@ def build(langs):
                'parentOrganization': {'@type': 'Organization', 'name': 'GRUPO VOES', 'legalName': 'GRUPO VOES, S.A. de C.V.', 'brand': [
                    {'@type': 'Brand', 'name': 'ERVOY', 'url': SITE + L.url('home')},
                    {'@type': 'Brand', 'name': L.t('marki.smb.nazwa'), 'url': 'https://' + L.t('marki.smb.link')},
-                   {'@type': 'Brand', 'name': L.t('marki.polaca.nazwa'), 'url': 'https://' + L.t('marki.polaca.link')}]},
+                   {'@type': 'Brand', 'name': L.t('marki.polaca.nazwa'), 'url': 'https://' + L.t('marki.polaca.link')},
+                   {'@type': 'Brand', 'name': L.t('marki.navium.nazwa'), 'url': 'https://' + L.t('marki.navium.link')}]},
                'address': {'@type': 'PostalAddress', 'streetAddress': 'Cambridge 103', 'postalCode': '64349', 'addressLocality': 'Monterrey',
                            'addressRegion': 'Nuevo León', 'addressCountry': 'MX'},
                'contactPoint': [{'@type': 'ContactPoint', 'contactType': 'sales', 'name': L.t(p + '.imie'), 'telephone': '+' + digits(L.t(p + '.telefon')),
                                  'email': L.t(p + '.email')} for p in ('kontakt.osoba1', 'kontakt.osoba2')]}
 
         # strona główna
-        frows, _, _ = fairs(L)
+        frows = upcoming_fairs
         render('home', 'home.html', seo=(L.t('home.seo.tytul'), L.t('home.seo.opis')), dark_header=True,
                paths=[['u1'], ['u2', 'u4', 'u3'], ['u5', 'u6']], next_fairs=frows[:3],
                hero_svg=Markup(hero_svg), map_href=map_href, hero_css=Markup(hero.CSS), panel_css=Markup(hero.panel_css(hero.PANEL_TIMES)),
@@ -392,9 +398,6 @@ def build(langs):
         render('wiedza.akt', 'cards.html', section='wiedza', crumbs=[], tabs=tabs('wiedza.akt'), kb_items=kb_items(UPDATES),
                faq=None, faq_title='', disclaimer=None,
                seo=(f"{L.t('wiedza.dzial.2.nazwa')} | ERVOY", L.t('wiedza.dzial.2.opis')), **common_kb)
-        render('wiedza.zas', 'cards.html', section='wiedza', crumbs=[], tabs=tabs('wiedza.zas'), kb_items=kb_items(RESOURCES),
-               faq=None, faq_title='', disclaimer=None,
-               seo=(f"{L.t('wiedza.dzial.3.nazwa')} | ERVOY", L.t('wiedza.dzial.3.opis')), **common_kb)
 
         for group, dz in ((ARTICLES, 1), (UPDATES, 2)):
             for k in group:
@@ -416,24 +419,23 @@ def build(langs):
                        legal_title=L.t('wiedza.et.podstawa'), disclaimer=L.t('wiedza.zastrzezenie'),
                        band_h2=L.t('wiedza.et.cta.h2'), band_text=L.t('wiedza.et.cta.tekst'), og_type='article', jsonld=[art_ld])
 
-        zas_crumbs = kb_crumb + [dict(label=L.t('wiedza.dzial.3.nazwa'), href=L.url('wiedza.zas'))]
-        rows, cats, cities = fairs(L)
         render('zas.targi', 'fairs.html', section='wiedza', seo=(f"{L.t('zas.targi.tytul')} | ERVOY", L.t('zas.targi.zapowiedz')),
-               label=L.t('wiedza.dzial.3.nazwa'), h1=L.t('zas.targi.tytul'), leads=[L.t('zas.targi.wstep')],
-               crumbs=zas_crumbs, crumb_here=L.t('zas.targi.tytul'), updated=L.d.get('zas.targi.aktualizacja'), tabs=None,
-               fairs=rows, fair_cats=cats, fair_cities=cities, outro=L.d.get('zas.targi.przygotowanie'))
-        groups, intro = glossary(L)
+               label=L.t('wiedza.label'), h1=L.t('zas.targi.tytul'), leads=[L.t('zas.targi.wstep')],
+               crumbs=kb_crumb, crumb_here=L.t('wiedza.dzial.3.nazwa'), updated=L.d.get('zas.targi.aktualizacja'), tabs=tabs('zas.targi'),
+               fairs=upcoming_fairs, past_fairs=past_fairs, fair_cats=fair_cats, fair_cities=fair_cities, outro=L.d.get('zas.targi.przygotowanie'))
+        groups, intro = gl_groups, gl_intro
         render('zas.slownik', 'glossary.html', section='wiedza', seo=(f"{L.t('zas.slownik.tytul')} | ERVOY", L.t('zas.slownik.zapowiedz')),
-               label=L.t('wiedza.dzial.3.nazwa'), h1=L.t('zas.slownik.tytul'), leads=[re.sub('<[^>]+>', '', b['h']) for b in intro],
-               crumbs=zas_crumbs, crumb_here=L.t('zas.slownik.tytul'), updated=L.d.get('zas.slownik.aktualizacja'), tabs=None,
+               label=L.t('wiedza.label'), h1=L.t('zas.slownik.tytul'), leads=[re.sub('<[^>]+>', '', b['h']) for b in intro],
+               crumbs=kb_crumb, crumb_here=L.t('wiedza.dzial.4.nazwa'), updated=L.d.get('zas.slownik.aktualizacja'), tabs=tabs('zas.slownik'),
                groups=groups, letters={g for g, _ in groups}, alphabet=list('ABCDEFGHIJKLMNOPQRSTUVWXYZ'),
                legal=Markup(legal_html(L.d.get('zas.slownik.podstawa'))), legal_title=L.t('wiedza.et.podstawa'))
 
         # marki, o nas, kontakt, polityka
         render('marki', 'brands.html', section='marki', label=L.t('marki.label'), h1=L.t('marki.h1'), leads=[L.t('marki.lead')],
                crumbs=[], crumb_here='', updated=None, tabs=None,
-               brands=[dict(name=L.t('marki.smb.nazwa'), text=L.t('marki.smb.tekst'), link=L.t('marki.smb.link'), img='smb-mx.png'),
-                       dict(name=L.t('marki.polaca.nazwa'), text=L.t('marki.polaca.tekst'), link=L.t('marki.polaca.link'), img='polaca-foods.png')])
+               # logo z paczek marek (SMB MX: paczka 3.0, Primary; proporcje 7,56 : 1, min. 28 px wysokości)
+               brands=[dict(key=k, name=L.t(f'marki.{k}.nazwa'), text=L.t(f'marki.{k}.tekst'), link=L.t(f'marki.{k}.link'), img=img, w=w, h=h)
+                       for k, img, w, h in (('smb', 'smb-mx.svg', 260, 34), ('polaca', 'polaca-foods.png', 220, 55), ('navium', 'navium.png', 150, 131))])
         about = ''.join([f"<p>{html.escape(L.t('onas.p2'))}</p>", f"<h2>{html.escape(L.t('onas.h2.monterrey'))}</h2>",
                          f"<p>{html.escape(L.t('onas.monterrey.p1'))}</p>", f"<h2>{html.escape(L.t('onas.h2.zasady'))}</h2>",
                          f"<p>{html.escape(L.t('onas.zasady.p1'))}</p>", f"<p>{html.escape(L.t('onas.zasady.p2'))}</p>"])

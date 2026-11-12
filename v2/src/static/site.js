@@ -24,6 +24,17 @@
   var filters = document.querySelector('[data-fairs-filters]');
   if (filters) {
     filters.hidden = false;
+    // targi zakończone po zbudowaniu strony przenosimy do minionych (najnowsze na górze)
+    var pastBody = document.querySelector('[data-fairs="past"] tbody');
+    var now = new Date();
+    var today = now.getFullYear() + '-' + ('0' + (now.getMonth() + 1)).slice(-2) + '-' + ('0' + now.getDate()).slice(-2);
+    Array.prototype.slice.call(document.querySelectorAll('[data-fairs="upcoming"] tbody tr')).reverse().forEach(function (tr) {
+      var end = tr.getAttribute('data-end');
+      if (end && end < today && pastBody) {
+        pastBody.insertBefore(tr, pastBody.firstChild);
+        document.querySelector('[data-fairs-past]').hidden = false;
+      }
+    });
     var rows = Array.prototype.slice.call(document.querySelectorAll('.fairs tbody tr'));
     var countEl = document.querySelector('[data-count]');
     var forms = JSON.parse(countEl.getAttribute('data-forms'));
@@ -49,7 +60,7 @@
         var okCat = !state.cat || (' ' + tr.getAttribute('data-cats') + ' ').indexOf(' ' + state.cat + ' ') >= 0;
         var okCity = !state.city || tr.getAttribute('data-city') === state.city;
         tr.hidden = !(okCat && okCity);
-        if (!tr.hidden) n++;
+        if (!tr.hidden && tr.closest('[data-fairs="upcoming"]')) n++;
       });
       filters.querySelectorAll('.chip').forEach(function (c) {
         c.setAttribute('aria-pressed', state[c.getAttribute('data-f')] === c.getAttribute('data-v') ? 'true' : 'false');

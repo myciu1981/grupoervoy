@@ -213,6 +213,10 @@ a.card:hover{border-color:var(--slate);color:var(--ink)}
 .fairs th{text-align:left;font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:var(--meta);padding:12px 16px 12px 0;border-bottom:1px solid var(--slate)}
 .fairs td{vertical-align:top;padding:22px 16px 22px 0;border-bottom:1px solid var(--rule)}
 .fairs tr[hidden]{display:none}
+.fairs-h2{font-size:22px;margin:40px 0 4px}
+.fairs-past{margin-top:24px}
+.fairs.past td{color:var(--ink-2)}
+.fairs.past .rec{display:none}
 .f-date{width:150px}
 .d1{font-family:var(--display);font-weight:500;font-size:20px;line-height:26px;color:var(--navy);font-variant-numeric:tabular-nums}
 .d2{font-size:13px;line-height:18px;color:var(--meta);margin-top:2px}
@@ -254,8 +258,9 @@ a.card:hover{border-color:var(--slate);color:var(--ink)}
 @media (max-width:700px){.gl-entry{grid-template-columns:1fr;gap:6px}}
 
 /* marki, kontakt */
-.brand{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;align-items:start;padding:36px 0;border-top:1px solid var(--rule)}
-.brand img{width:220px;height:auto;padding-top:6px}
+.brand{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;align-items:start;padding:36px 0;border-top:1px solid var(--rule)}
+.brand-mark{display:flex;align-items:flex-start;padding-top:6px}
+.brand-mark img{max-width:100%;height:auto}
 .brand h2{font-size:26px;margin-bottom:12px}
 @media (max-width:640px){.brand{grid-template-columns:1fr}}
 .people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
