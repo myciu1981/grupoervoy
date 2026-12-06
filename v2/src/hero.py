@@ -94,11 +94,11 @@ def dms(lon, lat):
 
 NAMES = {
     'pl': dict(gdy='Gdynia', ham='Hamburg', rot='Rotterdam', val='Walencja', mty='Monterrey', cdmx='Meksyk', cdmx_meta='stolica kraju',
-               alt='Altamira', ver='Veracruz', hq='Siedziba ERVOY', atl='Ocean Atlantycki', title='Mapa tras morskich z Gdyni i Walencji do Veracruz oraz połączeń lądowych do miasta Meksyk i Monterrey'),
+               alt='Altamira', ver='Veracruz', hq='Siedziba ERVOY', atl='Ocean Atlantycki', title='Mapa tras morskich z Gdyni i Walencji do portów Veracruz i Altamira oraz połączeń lądowych do miasta Meksyk i Monterrey'),
     'es': dict(cdmx_m='CDMX', gdy='Gdynia', ham='Hamburgo', rot='Róterdam', val='Valencia', mty='Monterrey', cdmx='Ciudad de México', cdmx_meta='',
-               alt='Altamira', ver='Veracruz', hq='Sede de ERVOY', atl='Océano Atlántico', title='Mapa de las rutas marítimas de Gdynia y Valencia a Veracruz y de las conexiones terrestres a Ciudad de México y Monterrey'),
+               alt='Altamira', ver='Veracruz', hq='Sede de ERVOY', atl='Océano Atlántico', title='Mapa de las rutas marítimas de Gdynia y Valencia a los puertos de Veracruz y Altamira y de las conexiones terrestres a Ciudad de México y Monterrey'),
     'en': dict(gdy='Gdynia', ham='Hamburg', rot='Rotterdam', val='Valencia', mty='Monterrey', cdmx='Mexico City', cdmx_meta='',
-               alt='Altamira', ver='Veracruz', hq='ERVOY headquarters', atl='Atlantic Ocean', title='Map of sea routes from Gdynia and Valencia to Veracruz and overland links to Mexico City and Monterrey'),
+               alt='Altamira', ver='Veracruz', hq='ERVOY headquarters', atl='Atlantic Ocean', title='Map of sea routes from Gdynia and Valencia to the ports of Veracruz and Altamira and overland links to Mexico City and Monterrey'),
 }
 
 GDY, VAL, VER, ALT = (18.53, 54.52), (-0.33, 39.45), (-96.13, 19.2), (-97.86, 22.4)
@@ -227,9 +227,9 @@ def render(lang, geo_path, map_href):
     ])
     svg = f'''<svg class="hero-map" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="{N['title']}">
 <image href="{map_href}" width="{W}" height="{H}"/>
-{draw('m-lane', d_ham, L_ham, ' d1')}{draw('m-lane', d_rot, L_rot, ' d2')}{draw('m-lane', d_alt, L_alt, ' d4')}
+{draw('m-lane', d_ham, L_ham, ' d1')}{draw('m-lane', d_rot, L_rot, ' d2')}
 {draw('m-lane m-mx', d_in, L_in, ' inl')}{draw('m-lane m-mx', d_gdl, L_gdl, ' inl')}{draw('m-lane m-mx', d_altin, L_altin, ' inl')}
-{draw('m-halo', d_val, L_val, ' v')}{draw('m-halo', d_main, L_main)}{draw('m-route', d_val, L_val, ' v')}{draw('m-route', d_main, L_main)}
+{draw('m-halo', d_val, L_val, ' v')}{draw('m-halo', d_main, L_main)}{draw('m-halo', d_alt, L_alt, ' d4')}{draw('m-route', d_val, L_val, ' v')}{draw('m-route', d_main, L_main)}{draw('m-route', d_alt, L_alt, ' d4')}
 <path id="p-main" d="{d_main}" fill="none"/><path id="p-val" d="{d_valfull}" fill="none"/><path id="p-in" d="{d_in}" fill="none"/>
 <path id="p-ham" d="{d_amb_ham}" fill="none"/><path id="p-rot" d="{d_amb_rot}" fill="none"/>
 <text class="m-sea" x="{ax:.1f}" y="{ay:.1f}" text-anchor="middle">{N['atl']}</text>

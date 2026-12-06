@@ -27,13 +27,13 @@
  "home.hero.sub": "Con base en un contrato, somos el representante local de su empresa ante clientes, distribuidores y autoridades. Así, para empezar no necesita abrir una sociedad propia en México. Definimos la fracción arancelaria, revisamos los requisitos de las NOM y preparamos con usted la etiqueta en español y los trámites de importación. También le ayudamos a encontrar clientes.",
  "home.hero.przycisk1": "Agende una asesoría",
  "home.hero.przycisk2": "Ver servicios",
- "home.hero.mapa.alt": "Mapa de las rutas marítimas de Gdynia y Valencia a Veracruz y de las conexiones terrestres a Ciudad de México y Monterrey",
+ "home.hero.mapa.alt": "Mapa de las rutas marítimas de Gdynia y Valencia a los puertos de Veracruz y Altamira y de las conexiones terrestres a Ciudad de México y Monterrey",
  "home.panel.label": "Ruta del producto",
- "home.panel.tytul": "Europa – Veracruz – Monterrey",
+ "home.panel.tytul": "Europa – Veracruz / Altamira – Monterrey",
  "home.panel.krok1": "Clasificación arancelaria",
  "home.panel.krok2": "Normas, etiqueta y documentos",
  "home.panel.krok3": "Transporte marítimo",
- "home.panel.krok4": "Despacho aduanero en Veracruz",
+ "home.panel.krok4": "Despacho aduanero en un puerto mexicano",
  "home.panel.krok5": "Distribución en México",
  "home.start.label": "¿En qué punto está?",
  "home.start.h2": "¿En qué punto está?",
@@ -462,6 +462,10 @@
   {
    "t": "p",
    "h": "Si todavía no tiene empresa en México, alguien tiene que representarle aquí y cuidar que el importador, el agente aduanal y los organismos de certificación trabajen con los mismos plazos. No tiene que ser el importador; muchas veces es mejor que esos papeles estén separados."
+  },
+  {
+   "t": "p",
+   "h": "El importador también puede ser ERVOY. Como marca de la empresa mexicana GRUPO VOES, con sede en Monterrey, podemos ser por contrato su importador y distribuidor exclusivo en México. Las condiciones se acuerdan por separado con cada fabricante. Si prefiere otro esquema, le ayudamos a elegir entre las opciones descritas arriba."
   }
  ],
  "art.4.podstawa": [

@@ -27,13 +27,13 @@
  "home.hero.sub": "Under a contract, we act as your company's local representative with customers, distributors and authorities, so you don't need your own Mexican company to get started. We determine the tariff code, check the requirements of Mexican NOM standards, and help you prepare the Spanish label and get through import formalities. We also help you find buyers.",
  "home.hero.przycisk1": "Book a consultation",
  "home.hero.przycisk2": "See our services",
- "home.hero.mapa.alt": "Map of sea routes from Gdynia and Valencia to Veracruz and overland links to Mexico City and Monterrey",
+ "home.hero.mapa.alt": "Map of sea routes from Gdynia and Valencia to the ports of Veracruz and Altamira and overland links to Mexico City and Monterrey",
  "home.panel.label": "Product route",
- "home.panel.tytul": "Europe – Veracruz – Monterrey",
+ "home.panel.tytul": "Europe – Veracruz / Altamira – Monterrey",
  "home.panel.krok1": "Tariff classification (HS)",
  "home.panel.krok2": "Standards, labelling and paperwork",
  "home.panel.krok3": "Sea freight",
- "home.panel.krok4": "Customs clearance in Veracruz",
+ "home.panel.krok4": "Customs clearance at a Mexican port",
  "home.panel.krok5": "Distribution in Mexico",
  "home.start.label": "Where are you starting from?",
  "home.start.h2": "Where are you starting from?",
@@ -462,6 +462,10 @@
   {
    "t": "p",
    "h": "If you don't yet have a company in Mexico, someone needs to represent you on the ground and make sure the importer, the customs broker and the certification bodies work to the same timeline. That doesn't have to be the importer; often it's better to keep those roles separate."
+  },
+  {
+   "t": "p",
+   "h": "ERVOY can also be the importer. As a brand of the Mexican company GRUPO VOES, based in Monterrey, we can become your exclusive importer and distributor in Mexico under a contract. Terms are agreed separately with each manufacturer. If you prefer another model, we help you choose among the options described above."
   }
  ],
  "art.4.podstawa": [
