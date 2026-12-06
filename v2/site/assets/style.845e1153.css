@@ -118,6 +118,15 @@ p{margin:0}
 .on-dark .alt-contact a{color:#fff}
 .hero .sub{font-size:17px;line-height:1.55;color:var(--ink-2);margin-top:20px;max-width:540px}
 .hero .acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+/* desktop: dwuliniowy nagłówek z reprezentacją (wariant B, 06.12.2026); przyciski mniejsze tylko tu, na telefonie zostaje 44 px */
+@media (min-width:1100px){
+  .hero-copy .inner{max-width:860px}
+  .hero h1{font-size:clamp(32px,2.65vw,38px)}
+  .hero .sub{max-width:640px;margin-top:16px}
+  .hero .acts{margin-top:24px;gap:12px}
+  .hero .acts .btn{min-height:36px;padding:7px 14px;font-size:13.5px;line-height:18px}
+  .hero .acts .btn svg{width:16px;height:16px}
+}
 .panel{position:absolute;right:max(var(--gutter),calc((100% - var(--wrap))/2));bottom:6%;width:252px;z-index:2;padding:16px 18px 12px;background:var(--navy);border:1px solid var(--navy);color:#fff}
 .panel .label{font-size:11px;letter-spacing:1.6px;margin:0 0 6px}
 .panel h2{font-size:14px;line-height:20px;color:#fff;margin:0 0 10px}
