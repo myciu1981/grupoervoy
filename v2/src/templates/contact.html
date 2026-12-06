@@ -1,20 +1,23 @@
 {% extends "page.html" %}
 {% block body %}
 <div class="section tight"><div class="wrap">
-<div class="people">
-{% for p in people %}<div class="person">
-<h2>{{ p.name }}</h2>
-<p class="role">{{ p.role }}</p>
-<p class="langs-spoken">{{ p.langs }}</p>
-<a href="{{ p.wa }}" rel="noopener">{{ icon_wa|safe }}{{ ui.whatsapp }}</a>
-<a href="tel:{{ p.tel_raw }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3h3l1.5 4-2 1.3a11 11 0 0 0 6.6 6.6l1.3-2 4 1.5v3A2.6 2.6 0 0 1 18.4 20 15.4 15.4 0 0 1 4 5.6 2.6 2.6 0 0 1 6.6 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>{{ p.tel }}</a>
-<a href="mailto:{{ p.email }}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m3.5 6 8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>{{ p.email }}</a>
-</div>{% endfor %}
-</div>
+<div class="people">{% for p in people %}{% with hl=2 %}{% include "person.html" %}{% endwith %}{% endfor %}</div>
+<div class="contact-row">
+<section class="next" aria-labelledby="next-h"><h2 id="next-h">{{ ui.next_h }}</h2>
+<ol class="steps">{% for s in ui.next_steps %}<li><p>{{ s }}</p></li>{% endfor %}</ol></section>
 <div class="company">
+<svg class="mini-map" viewBox="170 425 190 150" role="img" aria-label="Monterrey, Nuevo León, México">
+<image href="{{ map_href }}" x="0" y="0" width="1440" height="740"/>
+<path class="mm-route" d="M293 558 C 286 532, 273 506, 261 490"/>
+<circle class="mm-port" cx="293" cy="558" r="3.2"/><circle class="mm-hq" cx="261" cy="490" r="5"/>
+<text x="271" y="487" class="mm-lbl">Monterrey</text><text x="301" y="562" class="mm-lbl sm">Veracruz</text>
+</svg>
+<div class="co-text">
 <p><strong>{{ t('kontakt.firma.prawne') }}</strong><br>{{ t('kontakt.firma.marka') }}</p>
 <p>{{ ui.address }}: {{ t('kontakt.firma.adres') }}</p>
 <p><a href="mailto:{{ t('kontakt.firma.email') }}">{{ t('kontakt.firma.email') }}</a> · <a href="tel:+{{ t('kontakt.firma.telefon')|digits }}">{{ t('kontakt.firma.telefon') }}</a></p>
+<p class="clock" hidden>{{ ui.time_now }}: Monterrey <b data-tz="America/Monterrey"></b> · {{ ui.loc_pl }} <b data-tz="Europe/Warsaw"></b></p>
+</div></div>
 </div>
 </div></div>
 {% endblock %}

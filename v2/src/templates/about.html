@@ -2,27 +2,27 @@
 {% block body %}
 <div class="section tight"><div class="wrap">
 <div class="about-grid">
-<div class="prose">
-<p>{{ t('onas.p2') }}</p>
-<h2>{{ t('onas.h2.monterrey') }}</h2>
-<p>{{ t('onas.monterrey.p1') }}</p>
-</div>
+<div class="prose"><p>{{ t('onas.p2') }}</p></div>
 <aside class="approach on-dark" aria-labelledby="appr-h">
 <h2 id="appr-h">{{ t('onas.h2.zasady') }}</h2>
 <p>{{ t('onas.zasady.p1') }}</p>
 <p>{{ t('onas.zasady.p2') }}</p>
 </aside>
 </div>
+<div class="brand-strip">{% for b in brands %}<a href="https://{{ b.link }}" rel="noopener"><img src="/assets/{{ b.img }}" alt="{{ b.name }}" width="{{ b.w }}" height="{{ b.h }}" loading="lazy"></a>{% endfor %}
+<a class="link-more" href="{{ url('marki') }}">{{ ui.all_brands }} →</a></div>
+<section class="mty" aria-labelledby="mty-h">
+<div><h2 id="mty-h">{{ t('onas.h2.monterrey') }}</h2><p>{{ t('onas.monterrey.p1') }}</p></div>
+<svg class="mini-map" viewBox="170 425 190 150" role="img" aria-label="Monterrey, Nuevo León, México">
+<image href="{{ map_href }}" x="0" y="0" width="1440" height="740"/>
+<path class="mm-route" d="M293 558 C 286 532, 273 506, 261 490"/>
+<circle class="mm-port" cx="293" cy="558" r="3.2"/><circle class="mm-hq" cx="261" cy="490" r="5"/>
+<text x="271" y="487" class="mm-lbl">Monterrey</text><text x="301" y="562" class="mm-lbl sm">Veracruz</text>
+</svg>
+</section>
 <section class="team" aria-labelledby="team-h">
 <h2 id="team-h">{{ t('onas.h2.zespol') }}</h2>
-<div class="people">
-{% for p in people %}<div class="person">
-<h3>{{ p.name }}</h3>
-<p class="role">{{ p.role }}</p>
-<p class="langs-spoken">{{ p.langs }}</p>
-</div>{% endfor %}
-</div>
-<a class="link-more" href="{{ url('kontakt') }}">{{ t('onas.zespol.link') }} →</a>
+<div class="people">{% for p in people %}{% with hl=3 %}{% include "person.html" %}{% endwith %}{% endfor %}</div>
 </section>
 </div></div>
 {% endblock %}
