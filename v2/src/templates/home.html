@@ -5,13 +5,13 @@
 <section class="hero" aria-labelledby="hero-h">
 <div class="hero-stage">
 <div class="hero-copy"><div class="wrap"><div class="inner">
-<p class="label">{{ t('home.hero.label') }}</p>
 <h1 id="hero-h">{{ t('home.hero.h1') }}</h1>
 <p class="sub">{{ t('home.hero.sub') }}</p>
 <div class="acts">
-<a class="btn btn-p" href="{{ whatsapp }}" rel="noopener">{{ t('home.hero.przycisk1') }}</a>
+<a class="btn btn-p" href="{{ whatsapp }}" rel="noopener">{{ icon_wa|safe }}{{ t('home.hero.przycisk1') }}</a>
 <a class="btn btn-s" href="{{ url('uslugi') }}">{{ t('home.hero.przycisk2') }}</a>
 </div>
+<p class="alt-contact">{{ ui.or_email }} <a href="mailto:{{ t('kontakt.firma.email') }}">{{ t('kontakt.firma.email') }}</a></p>
 </div></div></div>
 <div class="hero-map-box">{{ hero_svg|safe }}</div>
 <aside class="panel on-dark" aria-label="{{ t('home.panel.label') }}">
@@ -24,10 +24,9 @@
 
 <section class="section" aria-labelledby="start-h">
 <div class="wrap">
-<div class="section-head"><p class="label">{{ t('home.start.label') }}</p><h2 id="start-h">{{ t('home.start.h2') }}</h2><p class="lead">{{ t('home.start.lead') }}</p></div>
+<div class="section-head"><h2 id="start-h">{{ t('home.start.h2') }}</h2><p class="lead">{{ t('home.start.lead') }}</p></div>
 <div class="paths">
 {% for p in paths %}<div class="path">
-<span class="num">0{{ loop.index }}</span>
 <h3>{{ t('home.start.' ~ loop.index ~ '.tytul') }}</h3>
 <p>{{ t('home.start.' ~ loop.index ~ '.tekst') }}</p>
 <ul>{% for key in p %}<li><a href="{{ url(key) }}">{{ t('home.uslugi.' ~ (services.index(key) + 1) ~ '.tytul') }} →</a></li>{% endfor %}</ul>
@@ -48,7 +47,7 @@
 
 <section class="section" aria-labelledby="kb-h">
 <div class="wrap">
-<div class="section-head"><p class="label">{{ t('home.wiedza.label') }}</p><h2 id="kb-h">{{ t('home.wiedza.h2') }}</h2><p class="lead">{{ t('home.wiedza.lead') }}</p></div>
+<div class="section-head"><h2 id="kb-h">{{ t('home.wiedza.h2') }}</h2><p class="lead">{{ t('home.wiedza.lead') }}</p></div>
 <div class="kb-cols">
 <div class="kb-col"><p class="label">{{ t('home.wiedza.kol1') }}</p><a href="{{ url('art.1') }}"><h3>{{ t('art.1.tytul') }}</h3></a><p>{{ t('art.1.zapowiedz') }}</p><a class="more" href="{{ url('art.1') }}">{{ ui.more }} →</a></div>
 <div class="kb-col"><p class="label">{{ t('home.wiedza.kol2') }}</p><a href="{{ url('akt.1') }}"><h3>{{ t('akt.1.tytul') }}</h3></a><p>{{ t('akt.1.zapowiedz') }}</p><a class="more" href="{{ url('akt.1') }}">{{ ui.more }} →</a></div>

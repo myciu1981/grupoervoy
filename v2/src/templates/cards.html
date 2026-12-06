@@ -2,13 +2,13 @@
 {% block body %}
 <div class="section tight"><div class="wrap">
 {% if steps %}
-<ol class="steps six">{% for s in steps %}<li><h3>{{ s.title }}</h3><p>{{ s.text }}</p></li>{% endfor %}</ol>
+<ol class="steps six">{% for s in steps %}<li><h2>{{ s.title }}</h2><p>{{ s.text }}</p></li>{% endfor %}</ol>
 {% endif %}
 {% if cards %}
-<div class="grid grid-3">{% for c in cards %}<a class="card" href="{{ c.href }}">{% if c.num %}<span class="num">{{ c.num }}</span>{% endif %}<h3>{{ c.title }}</h3><p>{{ c.text }}</p><span class="more">{{ ui.more }} →</span></a>{% endfor %}</div>
+<div class="grid grid-3">{% for c in cards %}<a class="card" href="{{ c.href }}"><h2>{{ c.title }}</h2><p>{{ c.text }}</p><span class="more" aria-hidden="true">→</span></a>{% endfor %}</div>
 {% endif %}
 {% if kb_items %}
-<div class="kb-list">{% for c in kb_items %}<a class="kb-item" href="{{ c.href }}"><span class="num">{{ c.num }}</span><div><h3>{{ c.title }}</h3><p>{{ c.text }}</p>{% if c.updated %}<p class="meta-line">{{ ui.updated }} {{ c.updated }}</p>{% endif %}</div></a>{% endfor %}</div>
+<div class="kb-list">{% for c in kb_items %}<a class="kb-item" href="{{ c.href }}"><div><h2>{{ c.title }}</h2><p>{{ c.text }}</p>{% if c.updated %}<p class="meta-line">{{ ui.updated }} {{ c.updated }}</p>{% endif %}</div></a>{% endfor %}</div>
 {% endif %}
 {% if extra %}<div class="prose" style="margin-top:56px">{{ extra|safe }}</div>{% endif %}
 {% if faq %}

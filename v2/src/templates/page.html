@@ -2,7 +2,6 @@
 {% block main %}
 <div class="page-head{% if tabs %} has-tabs{% endif %}"><div class="wrap">
 {% if crumbs %}<p class="crumbs">{% for c in crumbs %}<a href="{{ c.href }}">{{ c.label }}</a><span aria-hidden="true">/</span>{% endfor %}{{ crumb_here }}</p>{% endif %}
-{% if label %}<p class="label">{{ label }}</p>{% endif %}
 <h1>{{ h1 }}</h1>
 <span class="accent" aria-hidden="true"></span>
 {% if updated %}<p class="meta-line">{{ ui.updated }} {{ updated }}</p>{% endif %}

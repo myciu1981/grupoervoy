@@ -351,7 +351,7 @@ def build(langs):
         # strona główna
         frows = upcoming_fairs
         render('home', 'home.html', seo=(L.t('home.seo.tytul'), L.t('home.seo.opis')), dark_header=True,
-               paths=[['u1'], ['u2', 'u4', 'u3'], ['u5', 'u6']], next_fairs=frows[:3],
+               paths=[['u1'], ['u2', 'u4', 'u3'], ['u5', 'u6']], next_fairs=frows[:3], fairs_count=len(upcoming_fairs),
                hero_svg=Markup(hero_svg), map_href=map_href, hero_css=Markup(hero.CSS), panel_css=Markup(hero.panel_css(hero.PANEL_TIMES)),
                teaser=ARTICLES[:3], jsonld=[json.dumps(org, ensure_ascii=False), json.dumps(
                    {'@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE + L.url('home') + '#website', 'url': SITE + L.url('home'),
@@ -361,7 +361,7 @@ def build(langs):
         # usługi
         render('uslugi', 'cards.html', section='uslugi', label=L.t('uslugi.label'), h1=L.t('uslugi.h1'),
                leads=[L.t('uslugi.lead'), L.t('uslugi.lead2')], crumbs=[], crumb_here='', updated=None, tabs=None,
-               cards=[dict(href=L.url(k), num=f'0{i}', title=L.t(f'home.uslugi.{i}.tytul'), text=L.t(f'home.uslugi.{i}.tekst')) for i, k in enumerate(SERVICES, 1)],
+               cards=[dict(href=L.url(k), title=L.t(f'home.uslugi.{i}.tytul'), text=L.t(f'home.uslugi.{i}.tekst')) for i, k in enumerate(SERVICES, 1)],
                steps=None, kb_items=None, extra=None, faq=None, faq_title='', disclaimer=None)
         for i, k in enumerate(SERVICES, 1):
             render(k, 'blocks.html', section='uslugi', label=L.t(f'{k}.label'), h1=L.t(f'{k}.h1'), leads=[L.t(f'{k}.lead')],
@@ -440,16 +440,20 @@ def build(langs):
                          f"<p>{html.escape(L.t('onas.monterrey.p1'))}</p>", f"<h2>{html.escape(L.t('onas.h2.zasady'))}</h2>",
                          f"<p>{html.escape(L.t('onas.zasady.p1'))}</p>", f"<p>{html.escape(L.t('onas.zasady.p2'))}</p>"])
         people = []
+        # gotowa wiadomość WhatsApp w języku, którym mówi dana osoba (osoba1: PL/EN, osoba2: ES/EN)
+        person_langs = {'kontakt.osoba1': ('pl', 'en'), 'kontakt.osoba2': ('es', 'en')}
         for p in ('kontakt.osoba1', 'kontakt.osoba2'):
             tel = L.t(p + '.telefon')
+            msg_lang = code if code in person_langs[p] else 'en'
+            msg = (built[msg_lang] if msg_lang in built else L).t('cta.whatsapp.wiadomosc')
             people.append(dict(name=L.t(p + '.imie'), role=L.t(p + '.stanowisko'), langs=L.t(p + '.jezyki'), tel=tel, tel_raw='+' + digits(tel), email=L.t(p + '.email'),
-                               wa=f"https://wa.me/{digits(tel)}?text={quote(L.t('cta.whatsapp.wiadomosc'))}"))
+                               wa=f"https://wa.me/{digits(tel)}?text={quote(msg)}"))
         people_ld = [{'@type': 'Person', 'name': x['name'], 'jobTitle': x['role'], 'email': x['email'], 'telephone': x['tel_raw']} for x in people]
         render('onas', 'about.html', section='onas', label=L.t('onas.label'), h1=L.t('onas.h1'), leads=[L.t('onas.p1')],
                crumbs=[], crumb_here='', updated=None, tabs=None, people=people,
                jsonld=[json.dumps(dict(org, employee=people_ld), ensure_ascii=False)])
         render('kontakt', 'contact.html', section='kontakt', label=L.t('kontakt.label'), h1=L.t('kontakt.h1'), leads=[L.t('kontakt.lead')],
-               crumbs=[], crumb_here='', updated=None, tabs=None, people=people,
+               crumbs=[], crumb_here='', updated=None, tabs=None, people=people, no_band=True,
                jsonld=[json.dumps(dict(org, employee=people_ld), ensure_ascii=False)])
         render('polityka', 'blocks.html', seo=(f"{ui['privacy_h1']} | ERVOY", ui['privacy_h1']), label=None, h1=ui['privacy_h1'], leads=[],
                crumbs=[], crumb_here='', updated=None, tabs=None, body=Markup(f"<p>{html.escape(ui['privacy_pending'])}</p>"),

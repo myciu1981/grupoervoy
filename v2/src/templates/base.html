@@ -34,15 +34,15 @@
 <a class="skip" href="#tresc">{{ ui.skip }}</a>
 <header class="site-head{% if dark_header %} dark on-dark{% endif %}" id="top">
 <div class="wrap">
-<a class="logo" href="{{ url('home') }}" aria-label="ERVOY, {{ ui.home }}"><img src="/assets/{% if dark_header %}ERVOY_Wordmark_OnDark.svg{% else %}ERVOY_Wordmark_Primary.svg{% endif %}" alt="{{ t('stopka.alt.logo') }}" width="180" height="34"></a>
-<nav class="nav" aria-label="{{ ui.nav }}" id="nav"><ul>
+<a class="logo" href="{{ url('home') }}" aria-label="ERVOY, {{ ui.home }}"><picture><source media="(max-width:600px)" srcset="/assets/ERVOY_Icon_Primary.svg"><img src="/assets/{% if dark_header %}ERVOY_Wordmark_OnDark.svg{% else %}ERVOY_Wordmark_Primary.svg{% endif %}" alt="{{ t('stopka.alt.logo') }}" width="180" height="34"></picture></a>
+<nav class="nav" aria-label="{{ ui.nav }}" id="nav"><img class="nav-mark" src="/assets/{% if dark_header %}ERVOY_Wordmark_OnDark.svg{% else %}ERVOY_Wordmark_Primary.svg{% endif %}" alt="" width="160" height="30"><ul>
 {% for key, label in nav %}<li><a href="{{ url(key) }}"{% if section == key %} aria-current="page"{% endif %}>{{ label }}</a></li>
 {% endfor %}</ul></nav>
 <div class="langs" aria-label="{{ ui.langs }}">
 {% for l in lang_links %}<a href="{{ l.href }}" hreflang="{{ l.code }}" lang="{{ l.code }}"{% if l.current %} aria-current="true"{% endif %} title="{{ l.name }}">{{ l.flag|safe }}<span>{{ l.code|upper }}</span></a>{% endfor %}
 </div>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="{{ ui.menu }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
-<div class="head-cta"><a class="btn btn-p" href="{{ whatsapp }}" rel="noopener">{{ t('menu.cta') }}</a></div>
+<div class="head-cta"><a class="btn btn-p" href="{{ whatsapp }}" rel="noopener">{{ icon_wa|safe }}{{ t('menu.cta') }}</a></div>
 </div>
 </header>
 <main id="tresc">
@@ -54,6 +54,7 @@
 <h2 id="band-h">{{ band_h2 or t('pasek.h2') }}</h2>
 <p>{{ band_text or t('pasek.tekst') }}</p>
 <a class="btn btn-p" href="{{ whatsapp }}" rel="noopener">{{ icon_wa|safe }}{{ t('pasek.przycisk') }}</a>
+<p class="alt-contact">{{ ui.or_email }} <a href="mailto:{{ t('kontakt.firma.email') }}">{{ t('kontakt.firma.email') }}</a></p>
 </div>
 </section>
 {% endif %}
