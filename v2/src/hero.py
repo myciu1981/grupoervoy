@@ -279,6 +279,7 @@ CSS = f'''
  .m-halo.drw,.m-route.drw{{animation-duration:2.8s;animation-delay:.6s}}
  .m-halo.v,.m-route.v{{animation-delay:1.1s;animation-duration:1.6s}}
  .d1{{animation-delay:.2s}}.d2{{animation-delay:.4s}}.d4{{animation-delay:2.6s;animation-duration:1s}}
+.m-halo.d4,.m-route.d4{{animation-delay:2.5s;animation-duration:1s;animation-timing-function:cubic-bezier(.2,0,.3,1)}}
  .inl{{animation-delay:3s;animation-duration:1.4s}}
  .m-name,.m-meta,.m-port,.m-cap,.m-hq{{animation:m-fade .6s ease-out 1.6s both}}
  .m-ring{{animation:m-ring 3.2s ease-out 4s infinite}}
