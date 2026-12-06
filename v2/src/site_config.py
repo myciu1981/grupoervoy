@@ -60,7 +60,7 @@ UI = {
         'privacy_pending': 'Polityka prywatności jest w przygotowaniu i pojawi się tu wkrótce. Jeśli masz pytania o to, jak przetwarzamy dane, napisz na info@ervoy.mx.',
         'privacy_h1': 'Polityka prywatności',
         'call': 'Zadzwoń', 'write': 'Napisz e-mail', 'whatsapp': 'Napisz na WhatsApp', 'address': 'Adres',
-        'updated': 'Aktualizacja:', 'or_email': 'albo napisz na',
+        'updated': 'Aktualizacja:', 'or_email': 'albo napisz na', 'on_page': 'Na tej stronie', 'related': 'Inne usługi', 'svc_nav': 'Usługi ERVOY', 'aside_cta': 'Pierwsza rozmowa jest bezpłatna. Opowiedz nam o produkcie, a powiemy, od czego zacząć.', 'svc_short': ['Badanie rynku', 'Przygotowanie produktu', 'Reprezentacja', 'Import i logistyka', 'Dystrybutorzy', 'Targi i promocja'],
         'facts': [('Monterrey', 'Siedziba spółki w stanie Nuevo León'), ('Meksyk i Polska', 'Zespół po obu stronach Atlantyku'), ('{n} targów', 'W naszym kalendarzu, z terminem, miastem i opisem, dla kogo są'), ('3 marki siostrzane', 'Simple Made Blinds Mexico, Polaca Foods i Navium w GRUPO VOES')],
     },
     'es': {
@@ -76,7 +76,7 @@ UI = {
         'privacy_pending': 'Estamos preparando nuestro aviso de privacidad y lo publicaremos aquí en breve. Si tiene dudas sobre el tratamiento de sus datos, escríbanos a info@ervoy.mx.',
         'privacy_h1': 'Aviso de privacidad',
         'call': 'Llamar', 'write': 'Enviar correo', 'whatsapp': 'Escribir por WhatsApp', 'address': 'Dirección',
-        'updated': 'Actualizado:', 'or_email': 'o escríbanos a',
+        'updated': 'Actualizado:', 'or_email': 'o escríbanos a', 'on_page': 'En esta página', 'related': 'Otros servicios', 'svc_nav': 'Servicios de ERVOY', 'aside_cta': 'La primera conversación es gratuita. Cuéntenos de su producto y le decimos por dónde empezar.', 'svc_short': ['Estudio de mercado', 'Preparación de producto', 'Representación', 'Importación y logística', 'Distribuidores', 'Ferias y promoción'],
         'facts': [('Monterrey', 'Sede de la empresa en Nuevo León'), ('México y Polonia', 'Equipo a ambos lados del Atlántico'), ('{n} ferias', 'En nuestro calendario, con fecha, ciudad y para quién es cada una'), ('3 marcas hermanas', 'Simple Made Blinds Mexico, Polaca Foods y Navium, de GRUPO VOES')],
     },
     'en': {
@@ -92,7 +92,7 @@ UI = {
         'privacy_pending': 'Our privacy notice is being prepared and will be published here shortly. If you have questions about how we handle personal data, write to info@ervoy.mx.',
         'privacy_h1': 'Privacy notice',
         'call': 'Call', 'write': 'Send an email', 'whatsapp': 'Message on WhatsApp', 'address': 'Address',
-        'updated': 'Updated:', 'or_email': 'or email',
+        'updated': 'Updated:', 'or_email': 'or email', 'on_page': 'On this page', 'related': 'Other services', 'svc_nav': 'ERVOY services', 'aside_cta': 'The first conversation is free. Tell us about your product and we will tell you where to start.', 'svc_short': ['Market research', 'Product preparation', 'Representation', 'Import and logistics', 'Distributors', 'Trade shows'],
         'facts': [('Monterrey', 'Head office in Nuevo León'), ('Mexico and Poland', 'A team on both sides of the Atlantic'), ('{n} trade shows', 'In our calendar, with dates, city and who each one is for'), ('3 sister brands', 'Simple Made Blinds Mexico, Polaca Foods and Navium, part of GRUPO VOES')],
     },
 }

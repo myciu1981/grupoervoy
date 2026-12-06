@@ -1,0 +1,22 @@
+﻿{% extends "page.html" %}
+{% block body %}
+<nav class="svc-path" aria-label="{{ ui.svc_nav }}"><div class="wrap"><ol>
+{% for s in svc_nav %}<li><a href="{{ s.href }}"{% if s.current %} aria-current="page"{% endif %}>{{ s.label }}</a></li>{% endfor %}
+</ol></div></nav>
+<div class="section tight"><div class="wrap svc-layout">
+<div class="svc-main">
+{% for s in sections %}<section class="svc-sec" id="{{ s.id }}" aria-labelledby="h-{{ s.id }}"><h2 id="h-{{ s.id }}">{{ s.h2 }}</h2><div class="prose">{{ s.html }}</div></section>{% endfor %}
+</div>
+<aside class="svc-aside">
+{% if sections|length > 1 %}<nav class="svc-toc" aria-label="{{ ui.on_page }}"><p class="label">{{ ui.on_page }}</p><ol>{% for s in sections %}<li><a href="#{{ s.id }}">{{ s.h2 }}</a></li>{% endfor %}</ol></nav>{% endif %}
+{% if wynik %}<div class="svc-result"><h2>{{ wynik.h2 }}</h2>{{ wynik.html }}</div>{% endif %}
+<div class="svc-cta"><p>{{ ui.aside_cta }}</p>
+<a class="btn btn-p" href="{{ whatsapp }}" rel="noopener">{{ icon_wa|safe }}{{ t('menu.cta') }}</a>
+<p class="alt-contact">{{ ui.or_email }} <a href="mailto:info@ervoy.mx">info@ervoy.mx</a></p></div>
+</aside>
+</div></div>
+<div class="section svc-related"><div class="wrap">
+<h2>{{ ui.related }}</h2>
+<div class="grid grid-3">{% for c in related %}<a class="card" href="{{ c.href }}"><h3>{{ c.title }}</h3><p>{{ c.text }}</p><span class="more" aria-hidden="true">→</span></a>{% endfor %}</div>
+</div></div>
+{% endblock %}

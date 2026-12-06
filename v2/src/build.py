@@ -98,6 +98,35 @@ class Lang:
         return '/' + PREFIX[lang] + ROUTES[key][lang]
 
 
+def service_sections(L, n):
+    """Sekcje usługi: [(id, h2, html)] oraz osobno sekcja 'wynik' (Co dostajesz) do panelu bocznego."""
+    pre = f'u{n}.'
+    secs, wynik, cur = [], None, None
+    for k, v in L.d.items():
+        if not k.startswith(pre):
+            continue
+        rest = k[len(pre):]
+        if rest.startswith('h2.'):
+            cur = dict(id=rest[3:], h2=v, parts=[])
+            if cur['id'] == 'wynik':
+                wynik = cur
+            else:
+                secs.append(cur)
+        elif cur and not rest.startswith(('seo.', 'label', 'h1', 'lead')):
+            if re.match(r'.*\.lista\.\d+$', rest):
+                if cur['parts'] and cur['parts'][-1][0] == 'ul':
+                    cur['parts'][-1][1].append(v)
+                else:
+                    cur['parts'].append(('ul', [v]))
+            else:
+                cur['parts'].append(('p', v))
+
+    def to_html(parts):
+        return ''.join(f'<p>{html.escape(x)}</p>' if t == 'p' else '<ul>' + ''.join(f'<li>{html.escape(i)}</li>' for i in x) + '</ul>' for t, x in parts)
+    return ([dict(id=s['id'], h2=s['h2'], html=Markup(to_html(s['parts']))) for s in secs],
+            dict(h2=wynik['h2'], html=Markup(to_html(wynik['parts']))) if wynik else None)
+
+
 def service_body(L, n):
     pre = f'u{n}.'
     skip = {'seo.tytul', 'seo.opis', 'label', 'h1', 'lead'}
@@ -364,9 +393,14 @@ def build(langs):
                cards=[dict(href=L.url(k), title=L.t(f'home.uslugi.{i}.tytul'), text=L.t(f'home.uslugi.{i}.tekst')) for i, k in enumerate(SERVICES, 1)],
                steps=None, kb_items=None, extra=None, faq=None, faq_title='', disclaimer=None)
         for i, k in enumerate(SERVICES, 1):
-            render(k, 'blocks.html', section='uslugi', label=L.t(f'{k}.label'), h1=L.t(f'{k}.h1'), leads=[L.t(f'{k}.lead')],
+            secs, wynik = service_sections(L, i)
+            rel = [SERVICES[(i - 1 + d) % 6] for d in (1, 2, 3)]
+            render(k, 'service.html', section='uslugi', label=L.t(f'{k}.label'), h1=L.t(f'{k}.h1'), leads=[L.t(f'{k}.lead')],
                    crumbs=[dict(label=L.t('menu.uslugi'), href=L.url('uslugi'))], crumb_here=L.t(f'home.uslugi.{i}.tytul'),
-                   updated=None, tabs=None, body=Markup(service_body(L, i)), legal=None, legal_title='', disclaimer=None,
+                   updated=None, tabs=None, sections=secs, wynik=wynik,
+                   svc_nav=[dict(href=L.url(s), label=ui['svc_short'][j], current=s == k) for j, s in enumerate(SERVICES)],
+                   related=[dict(href=L.url(s), title=L.t(f'home.uslugi.{SERVICES.index(s) + 1}.tytul'), text=L.t(f'home.uslugi.{SERVICES.index(s) + 1}.tekst')) for s in rel],
+                   legal=None, legal_title='', disclaimer=None,
                    jsonld=[json.dumps({'@context': 'https://schema.org', '@type': 'Service', 'name': L.t(f'home.uslugi.{i}.tytul'),
                                        'description': L.t(f'{k}.seo.opis'), 'url': SITE + L.url(k), 'inLanguage': HTML_LANG[code],
                                        'provider': {'@id': ORG_ID}, 'areaServed': {'@type': 'Country', 'name': 'Mexico'}},
