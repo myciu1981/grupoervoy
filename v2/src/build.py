@@ -345,7 +345,7 @@ def build(langs):
                         seo_title=title, seo_desc=desc, og_title=title, og_desc=desc, canonical=canonical, alternates=alternates,
                         og_type='website', noindex=False, nav=nav, section=section, lang_links=lang_links, whatsapp=whatsapp,
                         css_hash=css_hash, js_hash=js_hash, services=SERVICES, icon_wa=Markup(ICON_WA), jsonld=[Markup(j) for j in jsonld],
-                        dark_header=False, no_band=False, band_h2=None, band_text=None, lang=code, map_href=map_href)
+                        dark_header=False, no_band=False, band_h2=None, band_text=None, lang=code)
             base.update(ctx)
             out_path = OUT / PREFIX[code] / path / 'index.html'
             out_path.parent.mkdir(parents=True, exist_ok=True)
@@ -480,12 +480,11 @@ def build(langs):
             tel = L.t(p + '.telefon')
             msg_lang = code if code in person_langs[p] else 'en'
             msg = (built[msg_lang] if msg_lang in built else L).t('cta.whatsapp.wiadomosc')
-            people.append(dict(loc=('Monterrey' if digits(tel).startswith('52') else ui['loc_pl']), name=L.t(p + '.imie'), role=L.t(p + '.stanowisko'), langs=L.t(p + '.jezyki'), tel=tel, tel_raw='+' + digits(tel), email=L.t(p + '.email'),
+            people.append(dict(name=L.t(p + '.imie'), role=L.t(p + '.stanowisko'), langs=L.t(p + '.jezyki'), tel=tel, tel_raw='+' + digits(tel), email=L.t(p + '.email'),
                                wa=f"https://wa.me/{digits(tel)}?text={quote(msg)}"))
         people_ld = [{'@type': 'Person', 'name': x['name'], 'jobTitle': x['role'], 'email': x['email'], 'telephone': x['tel_raw']} for x in people]
         render('onas', 'about.html', section='onas', label=L.t('onas.label'), h1=L.t('onas.h1'), leads=[L.t('onas.p1')],
                crumbs=[], crumb_here='', updated=None, tabs=None, people=people,
-               brands=[dict(name=L.t(f'marki.{k}.nazwa'), link=L.t(f'marki.{k}.link'), img=img, w=w, h=h) for k, img, w, h in (('smb', 'smb-mx.svg', 220, 29), ('polaca', 'polaca-foods.png', 180, 45))],
                jsonld=[json.dumps(dict(org, employee=people_ld), ensure_ascii=False)])
         render('kontakt', 'contact.html', section='kontakt', label=L.t('kontakt.label'), h1=L.t('kontakt.h1'), leads=[L.t('kontakt.lead')],
                crumbs=[], crumb_here='', updated=None, tabs=None, people=people, no_band=True,
