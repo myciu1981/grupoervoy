@@ -107,3 +107,4 @@
 (function(){var a=document.querySelector('.svc-path [aria-current]');if(a){var o=a.closest('ol');o.scrollLeft=a.offsetLeft-(o.clientWidth-a.offsetWidth)/2;}})();
 
 (function(){var c=document.querySelector('.clock');if(!c||!window.Intl)return;function t(){c.querySelectorAll('[data-tz]').forEach(function(b){b.textContent=new Intl.DateTimeFormat(document.documentElement.lang,{hour:'2-digit',minute:'2-digit',timeZone:b.dataset.tz}).format(new Date());});}t();c.hidden=false;setInterval(t,30000);})();
+

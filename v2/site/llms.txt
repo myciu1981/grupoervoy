@@ -12,7 +12,7 @@
 ## Services
 
 - [Market research and strategy](https://ervoy.mx/en/services/market-research/): We analyse competitors, prices, sales channels and regulatory requirements for your product in Mexico and finish with a clear recommendation.
-- [Getting your product ready for Mexico](https://ervoy.mx/en/services/product-compliance/): We check your product's requirements: tariff classification, NOM standards and certification. We prepare labelling that complies with Mexican rules.
+- [Getting your product ready for Mexico](https://ervoy.mx/en/services/product-compliance/): We check the requirements for your product: tariff classification, NOM standards and certification. We prepare labelling that complies with Mexican rules.
 - [Your local partner in Mexico](https://ervoy.mx/en/services/representation/): Local representation for European companies in Mexico. Operate in the market without setting up your own company straight away, under a contract with ERVOY.
 - [Import and logistics](https://ervoy.mx/en/services/import-and-logistics/): We help you set up importing into Mexico, choose the right partners and coordinate the first shipments from Europe.
 - [Distributors and sales growth](https://ervoy.mx/en/services/distributors/): We find and vet distributors and trading partners in Mexico, arrange the first contacts and support your sales growth.
@@ -22,10 +22,10 @@
 
 - [How to start selling your product in Mexico: first steps](https://ervoy.mx/en/knowledge/first-steps/): Where to start if you're planning to sell in Mexico: the order of steps, the key decisions and where manufacturers most often lose time.
 - [NOM standards: how to check whether they apply to your product](https://ervoy.mx/en/knowledge/nom-standards/): What Normas Oficiales Mexicanas are, when they apply and how to work out which requirements apply to a specific product.
-- [Your product's tariff code: why it matters so much](https://ervoy.mx/en/knowledge/tariff-code/): The tariff code affects duties, regulatory requirements and import paperwork. How it's determined and when it's worth getting an official ruling.
-- [Importer of record in Mexico: who can do it](https://ervoy.mx/en/knowledge/importer/): Who can be the importer, what role the importer plays in the process and what options you have if your company doesn't yet have its own structure in Mexico.
+- [Your product's tariff code: why it matters so much](https://ervoy.mx/en/knowledge/tariff-code/): The tariff code affects duties, regulatory requirements and import paperwork. How it's determined and when it's worth getting a binding ruling.
+- [Importer of record in Mexico: who can act as one](https://ervoy.mx/en/knowledge/importer/): Who can be the importer, what role the importer plays in the process and what options you have if your company doesn't yet have its own structure in Mexico.
 - [Origin of goods and duties in EU–Mexico trade](https://ervoy.mx/en/knowledge/origin-and-duties/): How to prove preferential origin, which documents you may need and why it pays to have them ready before shipment.
-- [Food labelling in Mexico and NOM-051 warning seals](https://ervoy.mx/en/knowledge/food-labelling/): How the black warning seals on packaging work, what they mean for label design and when a certificate of label compliance is worth having.
+- [Food labelling in Mexico and NOM-051 warning seals](https://ervoy.mx/en/knowledge/food-labelling/): How the black warning seals on packaging work, what they mean for label design and when a label conformity assessment (constancia de conformidad) is worth having.
 - [Who can hold a NOM certificate](https://ervoy.mx/en/knowledge/nom-certificate-holder/): What options a manufacturer outside Mexico has and why the choice of certificate holder matters for importing and selling later.
 - [Mexico's 2026 customs reform: what changed](https://ervoy.mx/en/knowledge/customs-reform-2026/): The main changes to Mexican customs law in 2026 and what they mean for companies importing into Mexico.
 - [Trade shows in Mexico: calendar](https://ervoy.mx/en/knowledge/trade-shows/): The trade shows that matter most for European manufacturers in Monterrey, Mexico City and Guadalajara, with dates, venues and a short description.
@@ -39,7 +39,7 @@
 
 ## Español
 
-- [Vender en México con productos europeos | ERVOY](https://ervoy.mx/es/): Ayudamos a fabricantes europeos a preparar sus productos para el mercado mexicano: estudio de mercado, NOM, etiquetado, importación y distribuidores.
+- [Vender productos europeos en México | ERVOY](https://ervoy.mx/es/): Ayudamos a fabricantes europeos a entrar al mercado mexicano: estudio de mercado, NOM, etiquetado, importación y distribuidores. Asesoría gratuita.
 - [Estudio de mercado y estrategia](https://ervoy.mx/es/servicios/estudio-de-mercado/)
 - [Preparación del producto para México](https://ervoy.mx/es/servicios/preparacion-de-producto/)
 - [Su socio local en México](https://ervoy.mx/es/servicios/representacion/)

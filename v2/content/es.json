@@ -20,8 +20,8 @@
  "stopka.og.tytul": "ERVOY: el mercado mexicano para empresas europeas",
  "stopka.og.opis": "Estudio de mercado, NOM, etiquetado, importación y representación local en México. Sede en Monterrey, equipo en México y Polonia.",
  "stopka.alt.logo": "ERVOY",
- "home.seo.tytul": "Vender en México con productos europeos | ERVOY",
- "home.seo.opis": "Ayudamos a fabricantes europeos a preparar sus productos para el mercado mexicano: estudio de mercado, NOM, etiquetado, importación y distribuidores.",
+ "home.seo.tytul": "Vender productos europeos en México | ERVOY",
+ "home.seo.opis": "Ayudamos a fabricantes europeos a entrar al mercado mexicano: estudio de mercado, NOM, etiquetado, importación y distribuidores. Asesoría gratuita.",
  "home.hero.label": "Empresas europeas. Oportunidades en México.",
  "home.hero.h1": "Representamos a empresas europeas en México\ny preparamos sus productos para la venta.",
  "home.hero.sub": "Con base en un contrato, somos el representante local de su empresa ante clientes, distribuidores y autoridades. Así, para empezar no necesita abrir una sociedad propia en México. Definimos la fracción arancelaria, revisamos los requisitos de las NOM y preparamos con usted la etiqueta en español y los trámites de importación. También le ayudamos a encontrar clientes.",
@@ -40,12 +40,12 @@
  "home.start.lead": "No necesita saber qué servicio le hace falta. Elija la situación que más se parece a la suya.",
  "home.start.1.tytul": "Quiero saber si México tiene sentido",
  "home.start.1.tekst": "Quiere saber quién comprará su producto, a qué precio y contra quién competirá, antes de invertir en certificación o en el primer embarque.",
- "home.start.2.tytul": "Tengo un producto. Quiero entrar al mercado mexicano.",
+ "home.start.2.tytul": "Tengo un producto y quiero entrar al mercado mexicano",
  "home.start.2.tekst": "La decisión de entrar ya está tomada. Ahora hay que preparar el producto, definir los requisitos de importación, encontrar un importador y contar con apoyo local.",
  "home.start.3.tytul": "Busco clientes en México",
  "home.start.3.tekst": "El producto está listo o casi listo. Necesita distribuidores, primeras reuniones comerciales o presencia en ferias.",
  "home.fakty.h2": "Una empresa mexicana con equipo en Polonia",
- "home.fakty.tekst": "Tenemos la sede en Monterrey y equipo en México y Polonia. Con Simple Made Blinds Mexico y Polaca Foods pasamos nosotros mismos por las NOM, el etiquetado, la importación y la búsqueda de clientes. Esa práctica es la que usamos con los productos de nuestros clientes.",
+ "home.fakty.tekst": "Tenemos la sede en Monterrey y equipo en México y Polonia. Con Simple Made Blinds Mexico y Polaca Foods resolvimos nosotros mismos las NOM, el etiquetado, la importación y la búsqueda de clientes. Esa experiencia es la que aplicamos a los productos de nuestros clientes.",
  "home.fakty.link": "Más sobre nosotros",
  "home.wiedza.label": "Conocimiento",
  "home.wiedza.h2": "Lo que conviene saber antes de entrar a México",
@@ -63,7 +63,7 @@
  "home.uslugi.2.tytul": "Preparación del producto para México",
  "home.uslugi.2.tekst": "Identificamos las NOM que aplican al producto, coordinamos la certificación y preparamos la etiqueta en español.",
  "home.uslugi.3.tytul": "Su socio local en México",
- "home.uslugi.3.tekst": "Con un contrato podemos representar a su empresa en México. Para empezar, no necesita abrir aquí una sociedad propia.",
+ "home.uslugi.3.tekst": "Mediante un contrato podemos representar a su empresa en México. Para empezar, no necesita abrir aquí una sociedad propia.",
  "home.uslugi.4.tytul": "Importación y logística",
  "home.uslugi.4.tekst": "Le ayudamos a elegir importador y agente aduanal, y coordinamos el transporte, el despacho y los primeros embarques.",
  "home.uslugi.5.tytul": "Distribuidores y desarrollo comercial",
@@ -84,7 +84,7 @@
  "u1.lead": "Antes de empezar a vender en México conviene saber para quién es su producto, contra quién va a competir, cómo están los precios y qué condiciones hay que cumplir para llegar al mercado.",
  "u1.h2.co": "Qué revisamos",
  "u1.co.p1": "Hacemos el estudio aquí, en México. Analizamos la competencia, visitamos tiendas y mayoristas y revisamos precios, empaques y la forma en que se presentan productos similares. Cuando es posible, también hablamos con distribuidores y compradores para entender mejor lo que necesita el mercado.",
- "u1.co.lista.intro": "El reporte puede incluir:",
+ "u1.co.lista.intro": "El informe puede incluir:",
  "u1.co.lista.1": "productos, marcas y precios de la competencia",
  "u1.co.lista.2": "los canales de venta más adecuados y cómo funciona cada uno",
  "u1.co.lista.3": "requisitos regulatorios, entre ellos NOM, clasificación arancelaria, aranceles y posibles permisos",
@@ -97,17 +97,17 @@
  "u2.seo.tytul": "NOM, clasificación arancelaria y etiquetado en México | ERVOY",
  "u2.seo.opis": "Revisamos los requisitos de su producto: clasificación arancelaria, NOM y certificación. Preparamos el etiquetado conforme a la regulación mexicana.",
  "u2.label": "Servicios",
- "u2.h1": "Preparación del producto para venderse en México",
+ "u2.h1": "Preparación del producto para su venta en México",
  "u2.lead": "Antes de que el producto llegue al punto de venta hay que revisar qué requisitos aplican en México y preparar todo lo necesario para introducirlo legalmente al mercado.",
  "u2.h2.klasyfikacja": "Clasificación arancelaria",
- "u2.klasyfikacja.p1": "La fracción arancelaria influye, entre otras cosas, en los aranceles, los requisitos regulatorios y los posibles permisos. Hacemos una clasificación preliminar de los productos y la validamos con el agente aduanal. En productos más complejos también ayudamos a preparar la documentación para solicitar un criterio oficial.",
+ "u2.klasyfikacja.p1": "La fracción arancelaria influye, entre otras cosas, en los aranceles, los requisitos regulatorios y los posibles permisos. Hacemos una clasificación preliminar de los productos y la validamos con el agente aduanal. En productos más complejos también ayudamos a preparar la documentación para presentar una consulta de clasificación arancelaria ante la autoridad.",
  "u2.h2.nom": "Normas Oficiales Mexicanas y certificación",
  "u2.nom.p1": "Definimos qué requisitos y normas aplican al producto y revisamos si puede comercializarse tal como está. Si hace falta certificar, le ayudamos a elegir el organismo adecuado, preparar la documentación, organizar las pruebas y coordinar el proceso hasta el final.",
  "u2.nom.p2": "Según el tipo de producto y el modelo de negocio, la certificación puede requerir la participación de una entidad registrada en México. Revisamos las opciones desde el principio, porque esto define cómo se importará y venderá después.",
  "u2.h2.etykieta": "Etiquetado en español",
- "u2.etykieta.p1": "Revisamos qué información debe llevar el empaque o la etiqueta y preparamos la versión en español conforme a los requisitos mexicanos. Si hace falta, también coordinamos la constancia de cumplimiento con la unidad correspondiente.",
+ "u2.etykieta.p1": "Revisamos qué información debe llevar el empaque o la etiqueta y preparamos la versión en español conforme a los requisitos mexicanos. Si hace falta, también coordinamos la constancia de conformidad con una unidad de inspección acreditada.",
  "u2.h2.kto": "Quién hace qué",
- "u2.kto.p1": "Una parte del trabajo la hacemos nosotros. Para lo que requiere una acreditación o una patente trabajamos con agentes aduanales, laboratorios y organismos de certificación e inspección acreditados. Coordinamos todo el proceso para que usted no tenga que gestionar a varios proveedores por separado.",
+ "u2.kto.p1": "Una parte del trabajo la hacemos nosotros. Para las tareas que requieren acreditación o patente trabajamos con agentes aduanales, laboratorios, organismos de certificación y unidades de inspección acreditados. Coordinamos todo el proceso para que usted no tenga que gestionar a varios proveedores por separado.",
  "u2.h2.wynik": "Qué recibe",
  "u2.wynik.lista.1": "la fracción arancelaria verificada con el agente aduanal",
  "u2.wynik.lista.2": "la lista de las NOM y demás requisitos que aplican al producto",
@@ -123,7 +123,7 @@
  "u3.jak.p1": "Con base en un contrato podemos representar a su empresa en el alcance que acordemos: ante socios comerciales, ante ciertas instituciones y ante las empresas que participan en la preparación y venta del producto. Lo que cubre la representación queda por escrito en el contrato.",
  "u3.jak.p2": "La sociedad en México puede abrirla después, cuando lleguen los pedidos y se vea que le conviene.",
  "u3.h2.prawna": "Presencia local",
- "u3.prawna.p1": "Puede incluir, por ejemplo, el trato con el organismo de certificación y con el agente aduanal en México.",
+ "u3.prawna.p1": "La representación puede incluir, por ejemplo, el trato con el organismo de certificación y con el agente aduanal en México.",
  "u3.h2.handlowa": "Apoyo comercial",
  "u3.handlowa.p1": "También podemos representar a su empresa ante clientes, distribuidores y posibles socios: presentar la oferta, responder dudas, asistir a reuniones y apoyar las negociaciones.",
  "u3.h2.spolka": "Si más adelante quiere su propia empresa",
@@ -131,7 +131,7 @@
  "u3.h2.wynik": "Qué recibe",
  "u3.wynik.lista.1": "un contrato que define qué cubre la representación",
  "u3.wynik.lista.2": "un socio en México para el trato con clientes, distribuidores, el organismo de certificación y el agente aduanal",
- "u3.wynik.lista.3": "empezar a vender sin abrir una sociedad propia",
+ "u3.wynik.lista.3": "la posibilidad de empezar a vender sin abrir una sociedad propia",
  "u3.wynik.lista.4": "apoyo para pasar las tareas a su empresa cuando decida abrir una sociedad propia",
  "u4.seo.tytul": "Importación a México y logística | ERVOY",
  "u4.seo.opis": "Le ayudamos a preparar la importación a México, elegir a los socios adecuados y coordinar los primeros embarques desde Europa.",
@@ -148,14 +148,14 @@
  "u4.wynik.lista.1": "un esquema de importación adecuado a su escala, con importador y agente aduanal",
  "u4.wynik.lista.2": "documentos comerciales, de transporte, aduanales y de producto revisados antes del embarque",
  "u4.wynik.lista.3": "el primer embarque de Europa a México coordinado",
- "u4.wynik.lista.4": "la revisión de si el producto puede tener trato arancelario preferencial y los documentos de origen",
+ "u4.wynik.lista.4": "la revisión del trato arancelario preferencial aplicable y las pruebas de origen",
  "u5.seo.tytul": "Distribuidores y desarrollo comercial en México | ERVOY",
  "u5.seo.opis": "Buscamos y verificamos distribuidores y socios comerciales en México, organizamos los primeros contactos y apoyamos el crecimiento de las ventas.",
  "u5.label": "Servicios",
  "u5.h1": "Distribuidores y desarrollo comercial",
  "u5.lead": "Una lista de empresas sacada de una base de datos sirve de poco. Buscamos distribuidores que encajen con su producto y su forma de vender, y los revisamos antes de concertar una reunión.",
  "u5.h2.szukanie": "Cómo buscamos socios",
- "u5.szukanie.p1": "Primero definimos qué socio necesita: qué cobertura debe tener, a qué clientes debe llegar y qué volumen de ventas o pedidos es adecuado para usted. Después identificamos empresas posibles y revisamos su perfil, su actividad y las marcas que ya manejan.",
+ "u5.szukanie.p1": "Primero definimos qué socio necesita: qué cobertura debe tener, a qué clientes debe llegar y qué volumen de ventas o pedidos es adecuado para usted. Después identificamos empresas candidatas y revisamos su perfil, su actividad y las marcas que ya manejan.",
  "u5.h2.rozmowy": "Conversaciones y primeros pedidos",
  "u5.rozmowy.p1": "Contactamos a las empresas seleccionadas, organizamos las primeras reuniones y podemos participar en ellas junto con usted. También ayudamos a definir las condiciones de colaboración y acompañamos el proceso hasta los primeros pedidos.",
  "u5.h2.dalej": "Cuando las ventas arrancan",
@@ -170,7 +170,7 @@
  "u6.label": "Servicios",
  "u6.h1": "Ferias y promoción",
  "u6.lead": "Una feria le permite conocer en pocos días a compradores y distribuidores de su sector. Le ayudamos a prepararse para volver con reuniones ya agendadas.",
- "u6.h2.wybor": "Elección de la feria y espacio",
+ "u6.h2.wybor": "Elección de la feria y del espacio",
  "u6.wybor.p1": "Le ayudamos a elegir los eventos adecuados para su sector y su cliente objetivo y a organizar la participación de su empresa.",
  "u6.h2.stoisko": "Diseño y montaje del stand",
  "u6.stoisko.p1": "Coordinamos el diseño y el montaje del stand en México, así como los aspectos técnicos de su presencia durante el evento.",
@@ -195,7 +195,7 @@
  "proces.3.tytul": "Propuesta y cotización",
  "proces.3.tekst": "Presentamos los siguientes pasos, el alcance de nuestro trabajo, quién se encarga de qué y un calendario estimado. En la cotización separamos nuestros honorarios de los costos externos, como pruebas, certificación o tarifas de los organismos.",
  "proces.4.tytul": "Preparación del producto",
- "proces.4.tekst": "Llevamos la preparación del producto para el mercado mexicano: coordinamos la clasificación arancelaria, la certificación, el etiquetado y el trabajo con el agente aduanal, los laboratorios y los organismos de certificación. Le mantenemos informado en todo momento.",
+ "proces.4.tekst": "Nos encargamos de preparar el producto para el mercado mexicano: coordinamos la clasificación arancelaria, la certificación, el etiquetado y el trabajo con el agente aduanal, los laboratorios y los organismos de certificación. Le mantenemos informado en todo momento.",
  "proces.5.tytul": "Primer embarque",
  "proces.5.tekst": "Le ayudamos a elegir el esquema de importación y a los socios adecuados, a preparar la documentación y a organizar el transporte. Coordinamos el primer despacho aduanero y la entrega en el lugar que usted indique en México.",
  "proces.6.tytul": "Ventas y crecimiento",
@@ -207,7 +207,7 @@
  "wiedza.seo.opis": "NOM, aranceles, importación, etiquetado y requisitos para vender en México. Información práctica para fabricantes europeos que quieren crecer en este mercado.",
  "wiedza.label": "Conocimiento",
  "wiedza.h1": "Lo que necesita saber para preparar su producto para México",
- "wiedza.lead": "Aquí reunimos respuestas a las preguntas que más aparecen al preparar un producto para venderse en México. Escribimos sobre regulación, normas, importación, etiquetado y aspectos prácticos de la operación. En cada artículo indicamos la fecha de actualización y las fuentes en las que nos basamos.",
+ "wiedza.lead": "Aquí reunimos respuestas a las preguntas más frecuentes al preparar un producto para su venta en México. Escribimos sobre regulación, normas, importación, etiquetado y aspectos prácticos de la operación. En cada artículo indicamos la fecha de actualización y las fuentes en las que nos basamos.",
  "wiedza.zastrzezenie": "Los artículos son informativos y no sustituyen el análisis de un producto concreto. Los requisitos pueden depender del tipo de producto, su clasificación y la forma de venta.",
  "wiedza.dzial.1.nazwa": "Artículos",
  "wiedza.dzial.1.opis": "Cómo funciona la entrada al mercado mexicano: normas, aranceles, importación y etiquetado.",
@@ -234,22 +234,22 @@
  "faq.3.pytanie": "¿Por qué es tan importante la fracción arancelaria?",
  "faq.3.odpowiedz": "La clasificación arancelaria influye, entre otras cosas, en el arancel, los requisitos regulatorios y los documentos necesarios para importar. Por eso conviene definirla y validarla antes del primer embarque.",
  "faq.4.pytanie": "¿Con qué productos trabajan?",
- "faq.4.odpowiedz": "Con productos de consumo e industriales fabricados en Europa, sin limitarnos a una industria. En la primera conversación le diremos si podemos ayudarle con su producto. Si no, también se lo diremos.",
+ "faq.4.odpowiedz": "Con productos de consumo e industriales fabricados en Europa, sin limitarnos a un solo sector. En la primera conversación le diremos si podemos ayudarle con su producto. Si no, también se lo diremos.",
  "faq.5.pytanie": "¿Cuánto cuesta empezar a vender en México?",
  "faq.5.odpowiedz": "Depende sobre todo del tipo de producto y de los requisitos que debe cumplir antes de venderse. Algunos productos necesitan principalmente un etiquetado correcto; otros, además, certificación, pruebas o permisos. Por eso preparamos la propuesta y la cotización después de analizar el producto. La primera asesoría es gratuita.",
- "faq.6.pytanie": "¿Cuánto tarda preparar un producto para venderse en México?",
+ "faq.6.pytanie": "¿Cuánto tiempo toma preparar un producto para venderlo en México?",
  "faq.6.odpowiedz": "Depende del producto, de los documentos requeridos, de la certificación y de los tiempos de los organismos externos. Después del análisis le presentamos un calendario estimado y le señalamos qué puede influir en la fecha de inicio de ventas.",
  "faq.7.pytanie": "¿Pueden ser ustedes el importador de mi mercancía?",
  "faq.7.odpowiedz": "Sí, si así lo acordamos. Podemos ser su importador y distribuidor exclusivo en México. Si prefiere otro esquema, le ayudamos a elegir al importador y coordinamos con él el primer embarque.",
  "faq.8.pytanie": "¿En qué idiomas podemos hablar?",
  "faq.8.odpowiedz": "En español, inglés y polaco. Bogusław Daniel habla polaco e inglés; Erick Escamilla, español e inglés.",
  "faq.9.pytanie": "¿Cómo empezamos?",
- "faq.9.odpowiedz": "Agende una asesoría gratuita y escríbanos unas líneas sobre su producto y sus planes para México. En la conversación definimos lo que necesita, después le pedimos la documentación para el análisis y le preparamos una propuesta de siguientes pasos.",
+ "faq.9.odpowiedz": "Agende una asesoría gratuita y escríbanos unas líneas sobre su producto y sus planes para México. En la conversación definimos lo que necesita, después le pedimos la documentación para el análisis y le preparamos una propuesta con los siguientes pasos.",
  "marki.seo.tytul": "Nuestras marcas en México | ERVOY",
  "marki.seo.opis": "Simple Made Blinds Mexico, Polaca Foods y Navium son, junto con ERVOY, marcas de GRUPO VOES. Lo que aprendemos con ellas lo aplicamos al trabajo con fabricantes europeos.",
  "marki.label": "Nuestras marcas",
  "marki.h1": "Desarrollamos nuestras propias marcas en México",
- "marki.lead": "Además de trabajar con fabricantes europeos, desarrollamos marcas propias en México. Pasamos por las mismas etapas que hacemos para nuestros clientes: preparar el producto y cumplir los requisitos locales, importar, resolver la logística y construir las ventas. Nuestra experiencia no viene solo de la consultoría, sino sobre todo de la práctica.",
+ "marki.lead": "Además de trabajar con fabricantes europeos, desarrollamos marcas propias en México. Recorremos las mismas etapas que con nuestros clientes: preparar el producto y cumplir los requisitos locales, importar, resolver la logística y construir las ventas. Nuestra experiencia no viene solo de la consultoría, sino sobre todo de la práctica.",
  "marki.smb.nazwa": "Simple Made Blinds Mexico",
  "marki.smb.tekst": "Sistemas de protección solar y persianas a la medida para casas, oficinas y desarrollos inmobiliarios en México. La marca combina soluciones europeas con fabricación e instalación locales.",
  "marki.smb.link": "simplemadeblinds.mx",
@@ -263,7 +263,7 @@
  "onas.seo.opis": "Empresa mexicana con sede en Monterrey y equipo en México y Polonia. Ayudamos a fabricantes europeos a preparar sus productos para venderse en México.",
  "onas.label": "Nosotros",
  "onas.h1": "Una empresa mexicana que une Europa con el mercado local",
- "onas.p1": "ERVOY es una marca de GRUPO VOES, empresa mexicana con sede en Monterrey, Nuevo León, y un equipo que trabaja en México y en Polonia. Por eso entendemos bien a las dos partes: al fabricante europeo, su forma de trabajar y lo que espera, y la realidad del mercado mexicano.",
+ "onas.p1": "ERVOY es una marca de GRUPO VOES, empresa mexicana con sede en Monterrey, Nuevo León, y un equipo que trabaja en México y en Polonia. Por eso conocemos bien los dos lados: cómo trabaja el fabricante europeo y qué espera, y cómo funciona realmente el mercado mexicano.",
  "onas.p2": "Nuestra experiencia empezó con marcas propias. Con Simple Made Blinds Mexico y Polaca Foods pasamos nosotros mismos por la preparación de productos, los requisitos formales, la importación, la logística y la construcción de ventas. Hoy aplicamos esa experiencia para ayudar a otros fabricantes europeos a crecer en México.",
  "onas.h2.monterrey": "Por qué Monterrey",
  "onas.monterrey.p1": "Monterrey es el centro industrial del norte de México, cerca de la frontera con Estados Unidos. Desde aquí llegamos fácilmente a los clientes del norte del país y a las principales rutas de transporte.",
@@ -305,7 +305,7 @@
  "art.1.tytul": "Cómo empezar a vender su producto en México: primeros pasos",
  "art.1.zapowiedz": "¿Por dónde empezar si planea vender en México? El orden de los pasos, las decisiones clave y los puntos donde los fabricantes suelen perder más tiempo.",
  "art.1.aktualizacja": "4 de octubre de 2026",
- "art.1.skrot": "Antes de buscar clientes, conviene revisar cuatro cosas en este orden: la fracción arancelaria, las NOM, el origen y los aranceles, y quién será el importador. De esas respuestas depende el precio del producto en México y, del precio, los canales de venta. Lo que más tiempo hace perder suele ser seguir estos pasos en el orden equivocado.",
+ "art.1.skrot": "Antes de buscar clientes, conviene revisar cuatro cosas en este orden: la fracción arancelaria, las NOM, el origen y los aranceles, y quién será el importador. De esas respuestas depende el precio del producto en México y, del precio, los canales de venta. Donde más tiempo se pierde es al seguir estos pasos en el orden equivocado.",
  "art.1.tresc": [
   {
    "t": "p",
@@ -317,7 +317,7 @@
   },
   {
    "t": "p",
-   "h": "El segundo paso son las normas. Algunos productos deben cumplir Normas Oficiales Mexicanas. A veces eso significa solo una etiqueta correcta en español; otras veces, un certificado emitido después de pruebas en México. La marca CE y los certificados europeos no sustituyen el procedimiento mexicano, aunque ayudan a preparar la documentación. Esta etapa suele ser la más larga y es la que marca el calendario de todo el proyecto."
+   "h": "El segundo paso son las normas. Algunos productos deben cumplir Normas Oficiales Mexicanas. A veces eso significa solo una etiqueta correcta en español; otras veces, un certificado emitido después de pruebas en México. El marcado CE y los certificados europeos no sustituyen el procedimiento mexicano, aunque ayudan a preparar la documentación. Esta etapa suele ser la más larga y es la que marca el calendario de todo el proyecto."
   },
   {
    "t": "p",
@@ -329,7 +329,7 @@
   },
   {
    "t": "p",
-   "h": "Hasta ahí tiene sentido hablar de canales de venta. Conviene preguntar qué certificados de calidad piden a sus proveedores las cadenas comerciales o los grandes compradores de su sector. La falta de un solo documento puede cerrar un canal entero, por bueno que sea el producto."
+   "h": "Solo entonces tiene sentido hablar de canales de venta. Conviene preguntar qué certificados de calidad piden a sus proveedores las cadenas comerciales o los grandes compradores de su sector. La falta de un solo documento puede cerrar un canal entero, por bueno que sea el producto."
   },
   {
    "t": "p",
@@ -369,7 +369,7 @@
   },
   {
    "t": "p",
-   "h": "En la práctica, cumplir se ve muy distinto según el producto. En unos basta una etiqueta correcta en español. En otros, una unidad de verificación emite un documento por modelo, cuyo número se declara en el pedimento. Y en otros hace falta un certificado de un organismo de certificación acreditado, emitido después de pruebas en un laboratorio en México. Los certificados y reportes de pruebas europeos ayudan a preparar el expediente, pero no sustituyen el procedimiento mexicano."
+   "h": "En la práctica, cumplir con una norma varía mucho según el producto. En unos basta una etiqueta correcta en español. En otros, una unidad de verificación emite un documento por modelo, cuyo número se declara en el pedimento. Y en otros hace falta un certificado de un organismo de certificación acreditado, emitido después de pruebas en un laboratorio en México. Los certificados y reportes de pruebas europeos ayudan a preparar el expediente, pero no sustituyen el procedimiento mexicano."
   },
   {
    "t": "p",
@@ -387,7 +387,7 @@
   }
  ],
  "art.3.tytul": "La fracción arancelaria: por qué importa tanto",
- "art.3.zapowiedz": "La fracción arancelaria influye en el arancel, los requisitos regulatorios y los documentos de importación. Cómo se define y cuándo conviene pedir un criterio oficial.",
+ "art.3.zapowiedz": "La fracción arancelaria influye en el arancel, los requisitos regulatorios y los documentos de importación. Cómo se define y cuándo conviene presentar una consulta de clasificación ante la autoridad.",
  "art.3.aktualizacja": "4 de octubre de 2026",
  "art.3.skrot": "La fracción arancelaria define al mismo tiempo el arancel, las normas que se revisan en el despacho, los padrones que necesita el importador y la regla de origen. La aduana europea y la mexicana pueden clasificar la misma mercancía de forma distinta, por eso conviene acordar la fracción por escrito antes del embarque. Si hay dudas, se puede solicitar una resolución con base en el artículo 47 de la Ley Aduanera.",
  "art.3.tresc": [
@@ -401,7 +401,7 @@
   },
   {
    "t": "p",
-   "h": "A veces solo una revisión cuidadosa de los materiales del producto cambia su clasificación. Con la nueva fracción puede dejar de aplicar una norma, desaparecer el padrón sectorial y cambiar la regla de origen. Un número arrastra la mitad de los requisitos."
+   "h": "A veces basta revisar con cuidado de qué está hecho el producto para que cambie su clasificación. Con la nueva fracción puede dejar de aplicar una norma, desaparecer el padrón sectorial y cambiar la regla de origen. Un número arrastra la mitad de los requisitos."
   },
   {
    "t": "p",
@@ -433,7 +433,7 @@
   },
   {
    "t": "p",
-   "h": "Algunas fracciones exigen además el padrón de sectores específicos. Ese registro lo tiene el importador, no el fabricante, y no se puede pedir prestado para un solo embarque. Conviene revisarlo antes de empezar a hablar con un posible importador."
+   "h": "Algunas fracciones exigen además la inscripción en el Padrón de Importadores de Sectores Específicos. Ese registro lo tiene el importador, no el fabricante, y no se puede pedir prestado para un solo embarque. Conviene revisarlo antes de empezar a hablar con un posible importador."
   },
   {
    "t": "p",
@@ -442,8 +442,8 @@
   {
    "t": "ul",
    "items": [
-    "un distribuidor que le compra la mercancía y la importa a su nombre,",
-    "una comercializadora, que importa la mercancía a su nombre y la revende,",
+    "un distribuidor que le compra la mercancía y la importa a nombre propio,",
+    "una comercializadora, que importa la mercancía a nombre propio y la revende,",
     "su propia empresa en México, una vez registrada ante el SAT."
    ]
   },
@@ -480,11 +480,11 @@
  "art.5.tytul": "Origen de la mercancía y aranceles en el comercio UE-México",
  "art.5.zapowiedz": "Cómo acreditar el origen preferente del producto, qué documentos pueden necesitarse y por qué conviene tenerlos antes del envío.",
  "art.5.aktualizacja": "4 de octubre de 2026",
- "art.5.skrot": "Muchas mercancías de la UE entran a México sin arancel o con una tasa reducida, pero solo con una prueba de origen válida: declaración en factura, certificado EUR.1 o declaración de exportador autorizado. Sin ella se aplica la tasa general, que para muchas mercancías es alta. El nuevo Acuerdo Comercial Interino UE–México se firmó en 2026, pero todavía no está en vigor.",
+ "art.5.skrot": "Muchas mercancías de la UE entran a México sin arancel o con una tasa reducida, pero solo con una prueba de origen válida: declaración en factura, certificado EUR.1 o declaración de exportador autorizado. Sin ella se aplica la tasa general, que para muchas mercancías es alta. El nuevo Acuerdo Comercial Interino UE-México se firmó en 2026, pero todavía no está en vigor.",
  "art.5.tresc": [
   {
    "t": "p",
-   "h": "El mismo producto europeo puede entrar a México sin arancel o pagar varias decenas por ciento. Muchas veces la diferencia la hace un solo documento. Desde el año 2000 el comercio entre la Unión Europea y México se rige por un tratado de libre comercio, el TLCUEM. Gracias a él muchas mercancías europeas entran sin arancel o con una tasa reducida, pero solo si las acompaña una prueba de origen. Sin ella se aplica la tasa general, que desde inicios de 2026 es alta para muchos productos y puede llegar a varias decenas por ciento."
+   "h": "El mismo producto europeo puede entrar a México sin arancel o pagar un arancel de dos dígitos. Muchas veces la diferencia la hace un solo documento. Desde el año 2000 el comercio entre la Unión Europea y México se rige por un tratado de libre comercio, el TLCUEM. Gracias a él muchas mercancías europeas entran sin arancel o con una tasa reducida, pero solo si las acompaña una prueba de origen. Sin ella se aplica la tasa general, que desde inicios de 2026 es alta para muchos productos y puede ser de dos dígitos."
   },
   {
    "t": "p",
@@ -508,7 +508,7 @@
   },
   {
    "t": "p",
-   "h": "Que la etiqueta diga «Made in Germany» o «Made in Poland» no significa todavía que la mercancía sea originaria en el sentido del tratado. Cuenta de dónde vienen los materiales y si tuvieron en la UE una transformación suficiente. El tratado tiene una regla para cada partida y algunos productos no la cumplen aunque se fabriquen en Europa. Si el exportador no es el fabricante, necesita declaraciones de origen de sus proveedores."
+   "h": "Que la etiqueta diga “Made in Germany” o “Made in Poland” no significa todavía que la mercancía sea originaria en el sentido del tratado. Cuenta de dónde vienen los materiales y si tuvieron en la UE una transformación suficiente. El tratado tiene una regla para cada partida y algunos productos no la cumplen aunque se fabriquen en Europa. Si el exportador no es el fabricante, necesita declaraciones de origen de sus proveedores."
   },
   {
    "t": "p",
@@ -548,7 +548,7 @@
   },
   {
    "t": "p",
-   "h": "El sello no es solo un símbolo en el empaque. En productos con sellos no se permiten personajes ni elementos dirigidos a niños, y están prohibidas las declaraciones de salud y parte de las declaraciones nutrimentales. Desde marzo de 2025 esos productos no pueden venderse en escuelas. Son decisiones que afectan el diseño del empaque y a veces el concepto de toda la marca."
+   "h": "El sello no es solo un símbolo en el empaque. En productos con sellos no se permiten personajes ni elementos dirigidos a niños, y están prohibidas las declaraciones saludables y parte de las declaraciones nutrimentales. Desde marzo de 2025 esos productos no pueden venderse en escuelas. Son decisiones que afectan el diseño del empaque y a veces el concepto de toda la marca."
   },
   {
    "t": "p",
@@ -620,7 +620,7 @@
  "akt.1.tytul": "Reforma aduanera 2026 en México: lo que cambió",
  "akt.1.zapowiedz": "Los principales cambios de la legislación aduanera mexicana en 2026 y lo que significan para las empresas que importan a México.",
  "akt.1.aktualizacja": "4 de octubre de 2026",
- "akt.1.skrot": "Desde el 1 de enero de 2026 está en vigor una amplia reforma de la Ley Aduanera. La multa por importar sin acreditar el cumplimiento de regulaciones no arancelarias, incluidas las NOM, pasó del 70–100% al 250–300% del valor comercial de la mercancía, y los agentes aduanales tienen más responsabilidad y piden más documentos. Por eso conviene revisar la fracción, la etiqueta y la prueba de origen antes del embarque.",
+ "akt.1.skrot": "Desde el 1 de enero de 2026 está en vigor una amplia reforma de la Ley Aduanera. La multa por importar sin acreditar el cumplimiento de regulaciones no arancelarias, incluidas las NOM, pasó del 70-100 % al 250-300 % del valor comercial de la mercancía, y los agentes aduanales tienen más responsabilidad y piden más documentos. Por eso conviene revisar la fracción, la etiqueta y la prueba de origen antes del embarque.",
  "akt.1.tresc": [
   {
    "t": "p",
@@ -838,7 +838,7 @@
     "<strong>Anexo 2.4.1</strong> – anexo de las reglas de comercio exterior de la Secretaría de Economía con las fracciones en las que el cumplimiento de una NOM se revisa en el despacho.",
     "<strong>CFDI</strong> – factura electrónica mexicana. Sin poder emitirla, una empresa no puede vender legalmente en México.",
     "<strong>COFEPRIS</strong> – Comisión Federal para la Protección contra Riesgos Sanitarios, de la Secretaría de Salud. Vigila, entre otros, alimentos, medicamentos y cosméticos.",
-    "<strong>Comercializadora</strong> – empresa que importa mercancía a su nombre por encargo de otra y la revende.",
+    "<strong>Comercializadora</strong> – empresa que importa mercancía a nombre propio por encargo de otra y la revende.",
     "<strong>Constancia de conformidad</strong> – documento de una unidad de inspección o verificación que confirma que la etiqueta cumple con la norma.",
     "<strong>Contraseña oficial NOM</strong> – marca oficial que indica el cumplimiento de una norma y se coloca en los productos certificados.",
     "<strong>DOF</strong> (Diario Oficial de la Federación) – medio oficial donde se publican leyes, reglamentos y normas.",
@@ -855,7 +855,7 @@
     "<strong>NOM</strong> (Norma Oficial Mexicana) – regla técnica obligatoria sobre seguridad, especificaciones o etiquetado.",
     "<strong>OCP</strong> (Organismo de Certificación de Producto) – organismo acreditado que emite certificados NOM.",
     "<strong>Padrón de Importadores</strong> – registro de importadores del SAT. Por regla general, sin inscripción no se puede importar, aunque existen excepciones.",
-    "<strong>Padrón de Sectores Específicos</strong> – registro adicional exigido para importar ciertos grupos de mercancías.",
+    "<strong>Padrón de Importadores de Sectores Específicos</strong> – registro adicional exigido para importar ciertos grupos de mercancías.",
     "<strong>Pedimento</strong> – declaración aduanera de importación o exportación.",
     "<strong>Precio estimado</strong> – precio de referencia fijado para ciertas mercancías. Declarar un valor menor activa la revisión del valor en aduana.",
     "<strong>PROFECO</strong> – Procuraduría Federal del Consumidor. Vigila, entre otras cosas, que los productos en el mercado cumplan las normas.",

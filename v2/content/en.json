@@ -40,7 +40,7 @@
  "home.start.lead": "You don't need to know which service you need. Pick the situation closest to yours.",
  "home.start.1.tytul": "I want to know whether Mexico makes sense",
  "home.start.1.tekst": "You want to know who will buy your product, at what price and who you'll be up against, before you invest in certification or a first shipment.",
- "home.start.2.tytul": "I have a product. I want to enter the Mexican market.",
+ "home.start.2.tytul": "I have a product and want to enter the Mexican market",
  "home.start.2.tekst": "You've decided to go ahead. Now you need to prepare the product, confirm the import requirements, find an importer and put local support in place.",
  "home.start.3.tytul": "I'm looking for buyers in Mexico",
  "home.start.3.tekst": "The product is ready or nearly ready. You need distributors, first sales meetings or a presence at trade shows.",
@@ -95,7 +95,7 @@
  "u1.wynik.lista.2": "a list of potential distributors and partners",
  "u1.wynik.lista.3": "a recommendation on whether and how to enter the market and where to start, or a clear “not yet”",
  "u2.seo.tytul": "NOM standards, classification and labelling in Mexico | ERVOY",
- "u2.seo.opis": "We check your product's requirements: tariff classification, NOM standards and certification. We prepare labelling that complies with Mexican rules.",
+ "u2.seo.opis": "We check the requirements for your product: tariff classification, NOM standards and certification. We prepare labelling that complies with Mexican rules.",
  "u2.label": "Services",
  "u2.h1": "Getting your product ready for sale in Mexico",
  "u2.lead": "Before the product goes on sale, you need to check which requirements apply in Mexico and prepare everything needed to sell it legally.",
@@ -170,7 +170,7 @@
  "u6.label": "Services",
  "u6.h1": "Trade shows and promotion",
  "u6.lead": "A trade show lets you meet buyers and distributors from your industry in a few days. We help you prepare so you come back with meetings already booked.",
- "u6.h2.wybor": "Choosing the show and the space",
+ "u6.h2.wybor": "Choosing the show and stand space",
  "u6.wybor.p1": "We help you choose events that suit your industry and target customers, and organise your company's participation on site.",
  "u6.h2.stoisko": "Stand design and build",
  "u6.stoisko.p1": "We coordinate the design and build of your stand in Mexico and the technical side of your presence during the event.",
@@ -240,7 +240,7 @@
  "faq.6.pytanie": "How long does it take to prepare a product for sale in Mexico?",
  "faq.6.odpowiedz": "It depends on the product, the documents required, certification and the external bodies involved. After the analysis we give you an expected timeline and flag anything that could delay the start of sales.",
  "faq.7.pytanie": "Can you act as the importer of my goods?",
- "faq.7.odpowiedz": "Yes, if we agree on it. We can be your exclusive importer and distributor in Mexico. If you prefer another model, we help you choose an importer and coordinate the first shipment with them.",
+ "faq.7.odpowiedz": "Yes, if we both agree. We can be your exclusive importer and distributor in Mexico. If you prefer another model, we help you choose an importer and coordinate the first shipment with them.",
  "faq.8.pytanie": "Which languages do you work in?",
  "faq.8.odpowiedz": "English, Spanish and Polish. Bogusław Daniel speaks Polish and English; Erick Escamilla speaks Spanish and English.",
  "faq.9.pytanie": "How do we get started?",
@@ -353,7 +353,7 @@
  "art.2.tytul": "NOM standards: how to check whether they apply to your product",
  "art.2.zapowiedz": "What Normas Oficiales Mexicanas are, when they apply and how to work out which requirements apply to a specific product.",
  "art.2.aktualizacja": "4 October 2026",
- "art.2.skrot": "Start with the tariff code. If it's listed in Annex 2.4.1, customs checks compliance with the standard at clearance. If it isn't, the standard may still apply – many NOMs cover products on sale and are enforced in the market. European certificates and the CE mark help with the paperwork, but they don't replace the Mexican procedure.",
+ "art.2.skrot": "Start with the tariff code. If it's listed in Annex 2.4.1, customs checks compliance with the standard at clearance. If it isn't, the standard may still apply: many NOMs cover products on sale and are enforced in the market. European certificates and the CE mark help with the paperwork, but they don't replace the Mexican procedure.",
  "art.2.tresc": [
   {
    "t": "p",
@@ -387,7 +387,7 @@
   }
  ],
  "art.3.tytul": "Your product's tariff code: why it matters so much",
- "art.3.zapowiedz": "The tariff code affects duties, regulatory requirements and import paperwork. How it's determined and when it's worth getting an official ruling.",
+ "art.3.zapowiedz": "The tariff code affects duties, regulatory requirements and import paperwork. How it's determined and when it's worth getting a binding ruling.",
  "art.3.aktualizacja": "4 October 2026",
  "art.3.skrot": "The tariff code sets the duty rate, the standards checked at clearance, any registers the importer needs and the rule of origin, all at once. European and Mexican customs can classify the same goods differently, so it pays to agree the code in writing before shipment. If the classification is in doubt, you can request a binding ruling under article 47 of the Ley Aduanera.",
  "art.3.tresc": [
@@ -405,7 +405,7 @@
   },
   {
    "t": "p",
-   "h": "It also happens that two customs authorities are both right and still disagree. The Harmonized System is binding in English and French, and each country uses its own translation. If a single word is lost in translation, European and Mexican customs can each, under their own law, put the same goods under different headings. This usually comes to light when the proof of origin is being issued and the goods are already on their way. That's why we agree the code in writing before shipment with the manufacturer, the European customs agent, the importer and the customs broker in Mexico."
+   "h": "Two customs authorities can also both be right and still disagree. The Harmonized System is binding in English and French, and each country uses its own translation. If a single word is lost in translation, European and Mexican customs can each, under their own law, put the same goods under different headings. This usually comes to light when the proof of origin is being issued and the goods are already on their way. That's why we agree the code in writing before shipment with the manufacturer, the European customs agent, the importer and the customs broker in Mexico."
   },
   {
    "t": "p",
@@ -422,7 +422,7 @@
    ]
   }
  ],
- "art.4.tytul": "Importer of record in Mexico: who can do it",
+ "art.4.tytul": "Importer of record in Mexico: who can act as one",
  "art.4.zapowiedz": "Who can be the importer, what role the importer plays in the process and what options you have if your company doesn't yet have its own structure in Mexico.",
  "art.4.aktualizacja": "4 October 2026",
  "art.4.skrot": "A European company without a Mexican tax registration can't clear its own goods, so it needs an importer: a distributor, an import service company (comercializadora) or its own company in Mexico. That choice decides who is responsible for the goods at the border and whose name goes on the certificates and compliance documents. It's often better to keep the importer and your local representative separate.",
@@ -508,11 +508,11 @@
   },
   {
    "t": "p",
-   "h": "\"Made in Germany\" or \"Made in Poland\" on a label doesn't yet mean the goods originate in the EU for the purposes of the agreement. What counts is where the materials come from and whether they underwent sufficient processing in the EU. The agreement has a separate rule for each heading, and some products don't meet it even though they're made in Europe. If the exporter isn't the manufacturer, it needs origin declarations from its suppliers."
+   "h": "\"Made in Germany\" or \"Made in Poland\" on a label doesn't by itself mean the goods originate in the EU for the purposes of the agreement. What counts is where the materials come from and whether they underwent sufficient processing in the EU. The agreement has a separate rule for each heading, and some products don't meet it even though they're made in Europe. If the exporter isn't the manufacturer, it needs origin declarations from its suppliers."
   },
   {
    "t": "p",
-   "h": "Not all EU goods are duty-free today. Some tariff codes pay the full rate or only a reduced one. Online duty calculators don't always reflect this, so we check the rate in the legal text and with the customs broker."
+   "h": "Not all EU goods are duty-free today. For some tariff codes the full rate still applies, or only a reduced one. Online duty calculators don't always reflect this, so we check the rate in the legal text and with the customs broker."
   },
   {
    "t": "p",
@@ -534,7 +534,7 @@
   }
  ],
  "art.6.tytul": "Food labelling in Mexico and NOM-051 warning seals",
- "art.6.zapowiedz": "How the black warning seals on packaging work, what they mean for label design and when a certificate of label compliance is worth having.",
+ "art.6.zapowiedz": "How the black warning seals on packaging work, what they mean for label design and when a label conformity assessment (constancia de conformidad) is worth having.",
  "art.6.aktualizacja": "4 October 2026",
  "art.6.skrot": "NOM-051 governs the entire label of food and drinks sold in Mexico, including the black octagonal warning seals, which are calculated per 100 g or 100 ml. Products carrying seals can't use characters aimed at children or certain health and nutrition claims. A label translated word for word from the EU version usually won't comply.",
  "art.6.tresc": [
@@ -605,7 +605,7 @@
   },
   {
    "t": "p",
-   "h": "The rules differ from standard to standard. Some products have no certificate at all, while for others the documents are issued in the importer's name. That's why we decide whose name the certificate will be in before the application is filed, together with the import model."
+   "h": "The rules differ from standard to standard. For some products there is no certificate at all, while for others the documents are issued in the importer's name. That's why we decide whose name the certificate will be in before the application is filed, together with the import model."
   }
  ],
  "art.7.podstawa": [

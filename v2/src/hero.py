@@ -152,15 +152,20 @@ def _rel(d):
     return ''.join(out)
 
 
+# ląd różany (jasny odcień karmazynu), PL i MX ciemniejszym różem z karmazynowym obrysem - wariant kolorów B, 12.2026
+MAP_COLORS = ('#0a263c', '.06', '#ffffff', '#f1e5e3', '#ead9d6', '#dcbfbb', '#82283a')
+
+
 def map_svg(geo_path):
     """Podkład mapy (siatka i lądy) jako osobny plik - wspólny dla wszystkich języków, cache'owany
     przez przeglądarkę. Kolory jako atrybuty, bez <style>, żeby nie zależeć od CSP."""
     land, eu, hi, grat = _geometry(geo_path)
+    g, go, edge, c_land, c_eu, c_hi, c_hi_edge = MAP_COLORS
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}">'
-            f'<path fill="none" stroke="#0a263c" stroke-opacity=".06" d="{_rel(grat)}"/>'
-            f'<g stroke="#ffffff" stroke-width=".8" stroke-linejoin="round">'
-            f'<path fill="#e9edf0" d="{_rel(land)}"/><path fill="#e1e6ea" d="{_rel(eu)}"/></g>'
-            f'<path fill="#c9d2da" stroke="#0a263c" stroke-opacity=".25" stroke-linejoin="round" d="{_rel(hi)}"/></svg>')
+            f'<path fill="none" stroke="{g}" stroke-opacity="{go}" d="{_rel(grat)}"/>'
+            f'<g stroke="{edge}" stroke-width=".8" stroke-linejoin="round">'
+            f'<path fill="{c_land}" d="{_rel(land)}"/><path fill="{c_eu}" d="{_rel(eu)}"/></g>'
+            f'<path fill="{c_hi}" stroke="{c_hi_edge}" stroke-opacity=".35" stroke-linejoin="round" d="{_rel(hi)}"/></svg>')
 
 
 CYCLE, START = 15, 3.2

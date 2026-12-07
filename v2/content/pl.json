@@ -24,7 +24,7 @@
  "home.seo.opis": "Pomagamy europejskim producentom wejść na rynek meksykański: badanie rynku, normy meksykańskie NOM, etykiety, import i dystrybutorzy. Bezpłatna konsultacja.",
  "home.hero.label": "Europejskie firmy. Meksykańskie możliwości.",
  "home.hero.h1": "Reprezentujemy europejskie firmy w Meksyku\ni przygotowujemy ich produkty do sprzedaży.",
- "home.hero.sub": "Na podstawie umowy jesteśmy lokalnym przedstawicielem Twojej firmy w kontaktach z klientami, dystrybutorami i urzędami. Dzięki temu na początek nie musisz zakładać własnej spółki w Meksyku. Dobieramy kod taryfowy, sprawdzamy wymagania norm meksykańskich NOM, pomagamy przygotować etykietę po hiszpańsku i przejść przez formalności importowe. Pomagamy też znaleźć odbiorców.",
+ "home.hero.sub": "Na podstawie umowy jesteśmy lokalnym przedstawicielem Twojej firmy w kontaktach z klientami, dystrybutorami i urzędami. Dzięki temu na początek nie musisz zakładać własnej spółki w Meksyku. Ustalamy kod taryfowy, sprawdzamy wymagania norm meksykańskich NOM, pomagamy przygotować etykietę po hiszpańsku i przejść przez formalności importowe. Pomagamy też znaleźć odbiorców.",
  "home.hero.przycisk1": "Umów konsultację",
  "home.hero.przycisk2": "Zobacz usługi",
  "home.hero.mapa.alt": "Mapa tras morskich z Gdyni i Walencji do portów Veracruz i Altamira oraz połączeń lądowych do miasta Meksyk i Monterrey",
@@ -40,7 +40,7 @@
  "home.start.lead": "Nie musisz wiedzieć, której usługi potrzebujesz. Wybierz sytuację najbliższą Twojej.",
  "home.start.1.tytul": "Sprawdzam, czy Meksyk ma sens",
  "home.start.1.tekst": "Chcesz wiedzieć, kto kupi Twój produkt, za ile i z kim będziesz konkurować, zanim zainwestujesz w certyfikację czy pierwszą dostawę.",
- "home.start.2.tytul": "Mam produkt. Chcę wejść na rynek meksykański.",
+ "home.start.2.tytul": "Mam produkt i chcę wejść na rynek meksykański",
  "home.start.2.tekst": "Decyzja o wejściu zapadła. Teraz trzeba przygotować produkt, ustalić wymagania importowe, znaleźć importera i zapewnić lokalne wsparcie.",
  "home.start.3.tytul": "Szukam odbiorców w Meksyku",
  "home.start.3.tekst": "Produkt jest gotowy albo prawie gotowy. Potrzebujesz dystrybutorów, pierwszych spotkań handlowych albo obecności na targach.",
@@ -57,7 +57,7 @@
  "home.wiedza.targi.link": "Cały kalendarz targów",
  "home.uslugi.label": "Usługi",
  "home.uslugi.h2": "W czym możemy Ci pomóc?",
- "home.uslugi.lead": "Zakres naszego wsparcia dopasowujemy do produktu i potrzeb firmy. Możemy wesprzeć Cię w jednym konkretnym obszarze albo poprowadzić cały proces – od analizy rynku i przygotowania produktu po uruchomienie sprzedaży i rozwój obecności w Meksyku.",
+ "home.uslugi.lead": "Zakres naszego wsparcia dopasowujemy do produktu i potrzeb firmy. Możemy wesprzeć Cię w jednym konkretnym obszarze albo poprowadzić cały proces: od analizy rynku i przygotowania produktu po uruchomienie sprzedaży i rozwój obecności w Meksyku.",
  "home.uslugi.1.tytul": "Badanie rynku i strategia",
  "home.uslugi.1.tekst": "Sprawdzamy na miejscu ceny, konkurencję i kanały sprzedaży. Na końcu mówimy, czy warto wchodzić do Meksyku i od czego zacząć.",
  "home.uslugi.2.tytul": "Przygotowanie produktu do sprzedaży w Meksyku",
@@ -93,19 +93,19 @@
  "u1.h2.wynik": "Co dostajesz",
  "u1.wynik.lista.1": "raport z badania w Meksyku: konkurencja, ceny, kanały sprzedaży i wymagania dla Twojego produktu",
  "u1.wynik.lista.2": "listę potencjalnych dystrybutorów i partnerów",
- "u1.wynik.lista.3": "rekomendację, czy i jak wchodzić na rynek oraz od czego zacząć – albo jasne „jeszcze nie”",
+ "u1.wynik.lista.3": "rekomendację, czy i jak wchodzić na rynek oraz od czego zacząć, albo jasne „jeszcze nie”",
  "u2.seo.tytul": "Normy meksykańskie NOM i etykiety w Meksyku | ERVOY",
  "u2.seo.opis": "Sprawdzamy wymagania dla produktu: klasyfikację taryfową, normy meksykańskie NOM i certyfikację. Przygotowujemy etykietę zgodną z meksykańskimi przepisami.",
  "u2.label": "Usługi",
  "u2.h1": "Przygotowanie produktu do sprzedaży w Meksyku",
- "u2.lead": "Zanim produkt trafi do sprzedaży, trzeba sprawdzić, jakie wymagania obowiązują w Meksyku i przygotować wszystkie elementy potrzebne do jego legalnego wprowadzenia na rynek.",
+ "u2.lead": "Zanim produkt trafi do sprzedaży, trzeba sprawdzić, jakie wymagania obowiązują w Meksyku, i przygotować wszystkie elementy potrzebne do jego legalnego wprowadzenia na rynek.",
  "u2.h2.klasyfikacja": "Klasyfikacja taryfowa",
- "u2.klasyfikacja.p1": "Kod taryfowy wpływa między innymi na cło, wymagania regulacyjne i ewentualne pozwolenia. Przygotowujemy wstępną klasyfikację produktów, a następnie weryfikujemy ją z agentem celnym. W przypadku bardziej złożonych produktów pomagamy również przygotować dokumentację potrzebną do uzyskania oficjalnej interpretacji.",
+ "u2.klasyfikacja.p1": "Kod taryfowy wpływa między innymi na cło, wymagania regulacyjne i ewentualne pozwolenia. Przygotowujemy wstępną klasyfikację produktów, a następnie weryfikujemy ją z agentem celnym. W przypadku bardziej złożonych produktów pomagamy również przygotować dokumentację potrzebną do uzyskania wiążącej interpretacji.",
  "u2.h2.nom": "Normy meksykańskie NOM i certyfikacja",
- "u2.nom.p1": "Ustalamy, które wymagania i normy dotyczą produktu oraz sprawdzamy, czy może on zostać wprowadzony na rynek w obecnej formie. Jeżeli potrzebna jest certyfikacja, pomagamy dobrać odpowiednią jednostkę, przygotować dokumentację, zorganizować badania i koordynować proces aż do jego zakończenia.",
+ "u2.nom.p1": "Ustalamy, które wymagania i normy dotyczą produktu, oraz sprawdzamy, czy może on zostać wprowadzony na rynek w obecnej formie. Jeżeli potrzebna jest certyfikacja, pomagamy dobrać odpowiednią jednostkę, przygotować dokumentację, zorganizować badania i koordynować proces aż do jego zakończenia.",
  "u2.nom.p2": "W zależności od rodzaju produktu i modelu działalności certyfikacja może wymagać udziału podmiotu zarejestrowanego w Meksyku. Omawiamy dostępne rozwiązania już na początku, ponieważ wpływa to na dalszy sposób importu i sprzedaży.",
  "u2.h2.etykieta": "Etykieta i oznakowanie po hiszpańsku",
- "u2.etykieta.p1": "Sprawdzamy, jakie informacje muszą znaleźć się na opakowaniu lub etykiecie oraz przygotowujemy ich hiszpańską wersję zgodną z wymaganiami meksykańskimi. W razie potrzeby koordynujemy również potwierdzenie zgodności z odpowiednią jednostką.",
+ "u2.etykieta.p1": "Sprawdzamy, jakie informacje muszą znaleźć się na opakowaniu lub etykiecie, oraz przygotowujemy ich hiszpańską wersję zgodną z wymaganiami meksykańskimi. W razie potrzeby koordynujemy również potwierdzenie zgodności przez odpowiednią jednostkę.",
  "u2.h2.kto": "Kto za co odpowiada",
  "u2.kto.p1": "Część prac wykonujemy sami, a w przypadku działań wymagających uprawnień współpracujemy z agentami celnymi, laboratoriami oraz akredytowanymi jednostkami certyfikującymi i inspekcyjnymi. Koordynujemy cały proces, dzięki czemu nie musisz samodzielnie zarządzać kilkoma wykonawcami.",
  "u2.h2.wynik": "Co dostajesz",
@@ -120,7 +120,7 @@
  "u3.h1": "Twój lokalny partner w Meksyku",
  "u3.lead": "Nie każda firma potrzebuje własnej spółki w Meksyku od pierwszego dnia. Na początek wystarczy partner na miejscu, który działa w Twoim imieniu w uzgodnionym zakresie.",
  "u3.h2.jak": "Jak to działa",
- "u3.jak.p1": "Na podstawie umowy możemy reprezentować Twoją firmę w uzgodnionym zakresie – w kontaktach z partnerami handlowymi, wybranymi instytucjami i podmiotami zaangażowanymi w przygotowanie oraz sprzedaż produktu. To, co obejmuje reprezentacja, zapisujemy w umowie.",
+ "u3.jak.p1": "Na podstawie umowy możemy reprezentować Twoją firmę w uzgodnionym zakresie: w kontaktach z partnerami handlowymi, wybranymi instytucjami i podmiotami zaangażowanymi w przygotowanie oraz sprzedaż produktu. To, co obejmuje reprezentacja, zapisujemy w umowie.",
  "u3.jak.p2": "Spółkę w Meksyku możesz założyć później, gdy pojawią się zamówienia i będzie widać, że się opłaca.",
  "u3.h2.prawna": "Lokalna obecność",
  "u3.prawna.p1": "Może to obejmować na przykład kontakty z jednostką certyfikującą i agentem celnym w Meksyku.",
@@ -155,9 +155,9 @@
  "u5.h1": "Dystrybutorzy i rozwój sprzedaży",
  "u5.lead": "Lista firm z bazy danych niewiele daje. Szukamy dystrybutorów, którzy pasują do Twojego produktu i sposobu sprzedaży, i sprawdzamy ich, zanim umówimy spotkanie.",
  "u5.h2.szukanie": "Jak szukamy partnerów",
- "u5.szukanie.p1": "Najpierw określamy, jakiego partnera potrzebujesz: jaki powinien mieć zasięg, do jakich klientów docierać i jaki poziom sprzedaży lub zamówień jest dla Ciebie odpowiedni. Następnie identyfikujemy potencjalne firmy i weryfikujemy ich profil, działalność oraz dotychczasowe marki.",
+ "u5.szukanie.p1": "Najpierw określamy, jakiego partnera potrzebujesz: jaki powinien mieć zasięg, do jakich klientów docierać i jaki poziom sprzedaży lub zamówień jest dla Ciebie odpowiedni. Następnie identyfikujemy potencjalne firmy i weryfikujemy ich profil, działalność oraz marki, które już prowadzą.",
  "u5.h2.rozmowy": "Rozmowy i pierwsze zamówienia",
- "u5.rozmowy.p1": "Kontaktujemy się z wybranymi firmami, organizujemy pierwsze spotkania i możemy uczestniczyć w rozmowach razem z Tobą. Pomagamy również w ustaleniu warunków współpracy i wspieramy proces prowadzący do pierwszych zamówień.",
+ "u5.rozmowy.p1": "Kontaktujemy się z wybranymi firmami, organizujemy pierwsze spotkania i możemy uczestniczyć w rozmowach razem z Tobą. Pomagamy też ustalić warunki współpracy i doprowadzić do pierwszych zamówień.",
  "u5.h2.dalej": "Gdy sprzedaż ruszy",
  "u5.dalej.p1": "Możemy zostać Twoim lokalnym partnerem również na dalszym etapie: wspierać dystrybutorów, rozwijać sieć odbiorców i dostarczać Ci informacji o zmianach oraz możliwościach na rynku.",
  "u5.h2.wynik": "Co dostajesz",
@@ -182,7 +182,7 @@
  "u6.wynik.lista.1": "wybór targów dla Twojej branży i zorganizowany udział",
  "u6.wynik.lista.2": "stoisko przygotowane i zbudowane na miejscu",
  "u6.wynik.lista.3": "materiały po hiszpańsku dopasowane do Meksyku",
- "u6.wynik.lista.4": "uporządkowane kontakty z targów i pierwsze odpowiedzi do potencjalnych klientów",
+ "u6.wynik.lista.4": "uporządkowane kontakty z targów i pierwsze wiadomości do potencjalnych klientów",
  "proces.seo.tytul": "Jak pracujemy | ERVOY",
  "proces.seo.opis": "Od bezpłatnej konsultacji, przez analizę produktu i ofertę, po pierwszą dostawę i rozwój sprzedaży w Meksyku. Zobacz, jak wygląda współpraca.",
  "proces.label": "Jak pracujemy",
@@ -197,7 +197,7 @@
  "proces.4.tytul": "Przygotowanie produktu",
  "proces.4.tekst": "Prowadzimy przygotowanie produktu do rynku meksykańskiego: koordynujemy klasyfikację taryfową, certyfikację, przygotowanie etykiety oraz współpracę z agentem celnym, laboratoriami i jednostkami certyfikującymi. Na bieżąco informujemy Cię o postępie prac.",
  "proces.5.tytul": "Pierwsza dostawa",
- "proces.5.tekst": "Pomagamy dobrać model importu i odpowiednich partnerów, przygotować dokumentację oraz zorganizować transport. Koordynujemy działania związane z pierwszą odprawą i dostawą do miejsca wskazanego w Meksyku.",
+ "proces.5.tekst": "Pomagamy dobrać model importu i odpowiednich partnerów, przygotować dokumentację oraz zorganizować transport. Koordynujemy działania związane z pierwszą odprawą i dostawą do wskazanego przez Ciebie miejsca w Meksyku.",
  "proces.6.tytul": "Sprzedaż i rozwój",
  "proces.6.tekst": "Po przygotowaniu produktu możemy pomóc znaleźć dystrybutorów i klientów, przygotować udział w targach oraz wspierać dalszy rozwój sprzedaży. W razie potrzeby możemy również pełnić rolę lokalnego partnera Twojej firmy w Meksyku.",
  "proces.h2.partnerzy": "Z kim współpracujemy",
@@ -231,7 +231,7 @@
  "art.2.tytul": "Normy meksykańskie NOM: jak sprawdzić, czy dotyczą Twojego produktu",
  "art.2.zapowiedz": "Czym są Normas Oficiales Mexicanas, kiedy obowiązują i jak ustalić, które wymagania dotyczą konkretnego produktu.",
  "art.3.tytul": "Kod taryfowy produktu: dlaczego jest tak ważny",
- "art.3.zapowiedz": "Kod taryfowy wpływa między innymi na cło, wymagania regulacyjne i dokumentację importową. Wyjaśniamy, jak go ustalić i kiedy warto uzyskać oficjalną interpretację.",
+ "art.3.zapowiedz": "Kod taryfowy wpływa między innymi na cło, wymagania regulacyjne i dokumentację importową. Wyjaśniamy, jak go ustalić i kiedy warto uzyskać wiążącą interpretację.",
  "art.4.tytul": "Importer w Meksyku: kto może nim być",
  "art.4.zapowiedz": "Kto może być importerem, jaką rolę pełni importer w całym procesie i jakie rozwiązania są dostępne, jeśli Twoja firma nie ma jeszcze własnej struktury w Meksyku.",
  "art.5.tytul": "Pochodzenie towaru i cło w handlu UE–Meksyk",
@@ -245,18 +245,18 @@
  "zas.targi.tytul": "Targi branżowe w Meksyku: kalendarz",
  "zas.targi.zapowiedz": "Najważniejsze targi dla europejskich producentów w Monterrey, Ciudad de México i Guadalajarze, wraz z terminami, lokalizacją i krótką charakterystyką.",
  "zas.slownik.tytul": "Słownik pojęć: handel i import w Meksyku",
- "zas.slownik.zapowiedz": "Najczęściej używane meksykańskie pojęcia związane z importem, cłami, certyfikacją i handlem – wyjaśnione po polsku.",
+ "zas.slownik.zapowiedz": "Najczęściej używane meksykańskie pojęcia związane z importem, cłami, certyfikacją i handlem, wyjaśnione po polsku.",
  "faq.h2": "Najczęstsze pytania",
  "faq.1.pytanie": "Czym jest NOM i kiedy obowiązuje?",
  "faq.1.odpowiedz": "Normas Oficiales Mexicanas to obowiązkowe meksykańskie normy techniczne dotyczące między innymi bezpieczeństwa, parametrów technicznych i oznakowania produktów. Nie każdy produkt podlega tym samym wymaganiom. To, które normy mają zastosowanie, zależy między innymi od rodzaju produktu i jego klasyfikacji. Sprawdzamy to na etapie analizy.",
  "faq.2.pytanie": "Czy muszę założyć spółkę w Meksyku, żeby sprzedawać tam swoje produkty?",
  "faq.2.odpowiedz": "Nie zawsze. W zależności od produktu i modelu sprzedaży można rozpocząć działalność we współpracy z importerem, dystrybutorem lub innym lokalnym partnerem. W określonych sytuacjach możemy również zapewnić lokalne wsparcie i reprezentację firmy na podstawie umowy. Własną spółkę warto rozważyć wtedy, gdy skala działalności uzasadnia stworzenie własnej struktury w Meksyku.",
  "faq.3.pytanie": "Dlaczego kod taryfowy jest taki ważny?",
- "faq.3.odpowiedz": "Klasyfikacja taryfowa wpływa między innymi na stawkę cła, wymagania regulacyjne i dokumentację potrzebną przy imporcie. Dlatego warto ustalić ją przed pierwszą wysyłką i zweryfikować ją odpowiednio wcześnie.",
+ "faq.3.odpowiedz": "Klasyfikacja taryfowa wpływa między innymi na stawkę cła, wymagania regulacyjne i dokumentację potrzebną przy imporcie. Dlatego warto ją ustalić i zweryfikować przed pierwszą wysyłką.",
  "faq.4.pytanie": "Z jakimi produktami pracujecie?",
- "faq.4.odpowiedz": "Z produktami konsumenckimi i przemysłowymi z Europy, bez ograniczenia do jednej branży. Na pierwszej rozmowie powiemy, czy umiemy pomóc przy Twoim produkcie. Jeśli nie, też to usłyszysz.",
+ "faq.4.odpowiedz": "Z produktami konsumenckimi i przemysłowymi z Europy, bez ograniczenia do jednej branży. W pierwszej rozmowie powiemy, czy możemy pomóc przy Twoim produkcie. Jeśli nie, też to usłyszysz.",
  "faq.5.pytanie": "Ile kosztuje rozpoczęcie sprzedaży w Meksyku?",
- "faq.5.odpowiedz": "To zależy przede wszystkim od rodzaju produktu i wymagań, które trzeba spełnić przed rozpoczęciem sprzedaży. Niektóre produkty wymagają przede wszystkim odpowiedniego oznakowania, inne dodatkowej certyfikacji, badań lub pozwoleń. Dlatego ofertę i wycenę przygotowujemy dopiero po analizie produktu, a pierwsza konsultacja jest bezpłatna.",
+ "faq.5.odpowiedz": "To zależy przede wszystkim od rodzaju produktu i wymagań, które trzeba spełnić przed rozpoczęciem sprzedaży. Niektóre produkty wymagają głównie odpowiedniego oznakowania, inne dodatkowej certyfikacji, badań lub pozwoleń. Dlatego ofertę i wycenę przygotowujemy dopiero po analizie produktu, a pierwsza konsultacja jest bezpłatna.",
  "faq.6.pytanie": "Ile trwa przygotowanie produktu do sprzedaży w Meksyku?",
  "faq.6.odpowiedz": "Czas zależy od produktu, wymaganych dokumentów, certyfikacji i udziału zewnętrznych jednostek. Po analizie produktu przedstawiamy przewidywany harmonogram i wskazujemy elementy, które mogą mieć wpływ na termin rozpoczęcia sprzedaży.",
  "faq.7.pytanie": "Czy możecie być importerem mojego towaru?",
@@ -269,7 +269,7 @@
  "marki.seo.opis": "Simple Made Blinds Mexico, Polaca Foods i Navium to, obok ERVOY, marki GRUPO VOES. Doświadczenie z ich rozwoju wykorzystujemy w pracy dla europejskich producentów.",
  "marki.label": "Nasze marki",
  "marki.h1": "Sami rozwijamy marki na rynku meksykańskim",
- "marki.lead": "Oprócz współpracy z europejskimi producentami rozwijamy w Meksyku własne marki. Sami przechodzimy przez te same etapy, które realizujemy dla naszych klientów – od przygotowania produktu i spełnienia lokalnych wymagań, przez import i logistykę, po budowanie sprzedaży. Dzięki temu nasze doświadczenie wynika nie tylko z doradztwa, ale przede wszystkim z praktyki.",
+ "marki.lead": "Oprócz współpracy z europejskimi producentami rozwijamy w Meksyku własne marki. Sami przechodzimy przez te same etapy, które realizujemy dla naszych klientów: od przygotowania produktu i spełnienia lokalnych wymagań, przez import i logistykę, po budowanie sprzedaży. Dzięki temu nasze doświadczenie wynika nie tylko z doradztwa, ale przede wszystkim z praktyki.",
  "marki.smb.nazwa": "Simple Made Blinds Mexico",
  "marki.smb.tekst": "Systemy osłon okiennych i rolety wykonywane na wymiar dla meksykańskich domów, biur i inwestycji deweloperskich. Marka łączy europejskie rozwiązania z lokalną produkcją i montażem w Meksyku.",
  "marki.smb.link": "simplemadeblinds.mx",
@@ -277,13 +277,13 @@
  "marki.polaca.tekst": "Produkty spożywcze z Europy Środkowej dla meksykańskich sklepów, hurtowni i sektora gastronomicznego. Polaca Foods rozwija kanał importowy, który umożliwia wprowadzanie do Meksyku produktów różnych europejskich producentów.",
  "marki.polaca.link": "polacafoods.lat",
  "marki.navium.nazwa": "Navium",
- "marki.navium.tekst": "Wynajem, sprzedaż i zarządzanie nieruchomościami w Meksyku. Navium obsługuje właścicieli, najemców i kupujących – od znalezienia nieruchomości i zawarcia umowy po bieżące zarządzanie.",
+ "marki.navium.tekst": "Wynajem, sprzedaż i zarządzanie nieruchomościami w Meksyku. Navium obsługuje właścicieli, najemców i kupujących: od znalezienia nieruchomości i zawarcia umowy po bieżące zarządzanie.",
  "marki.navium.link": "navium.mx",
  "onas.seo.tytul": "O nas | ERVOY",
  "onas.seo.opis": "Meksykańska spółka z Monterrey z zespołem w Meksyku i w Polsce. Pomagamy europejskim producentom przygotować produkty do sprzedaży w Meksyku.",
  "onas.label": "O nas",
  "onas.h1": "Meksykańska spółka, która łączy Europę z lokalnym rynkiem",
- "onas.p1": "ERVOY to marka meksykańskiej spółki GRUPO VOES z siedzibą w Monterrey, w stanie Nuevo León, z zespołem działającym w Meksyku i w Polsce. Dzięki temu dobrze rozumiemy obie strony współpracy – europejskiego producenta, jego sposób działania i oczekiwania oraz lokalne realia meksykańskiego rynku.",
+ "onas.p1": "ERVOY to marka meksykańskiej spółki GRUPO VOES z siedzibą w Monterrey, w stanie Nuevo León, z zespołem działającym w Meksyku i w Polsce. Dzięki temu dobrze rozumiemy obie strony współpracy: europejskiego producenta, jego sposób działania i oczekiwania oraz lokalne realia meksykańskiego rynku.",
  "onas.p2": "Nasze doświadczenie zaczęło się od własnych marek. Przy Simple Made Blinds Mexico i Polaca Foods sami przechodziliśmy przez przygotowanie produktów, wymagania formalne, import, logistykę i budowanie sprzedaży. Dziś wykorzystujemy te doświadczenia, pomagając kolejnym europejskim producentom rozwijać ich działalność w Meksyku.",
  "onas.h2.monterrey": "Dlaczego Monterrey",
  "onas.monterrey.p1": "Monterrey to przemysłowe centrum północnego Meksyku, blisko granicy z USA. Stąd łatwo dojechać do klientów na północy kraju i do głównych tras transportowych.",
@@ -351,7 +351,7 @@
   },
   {
    "t": "p",
-   "h": "Najwięcej czasu traci się na robieniu kroków w złej kolejności. Typowe przykłady to projekt etykiety zlecony przed sprawdzeniem wymagań normy, kod taryfowy zmieniony po jednej stronie bez poinformowania drugiej albo próbki do badań wysłane w wersji, której w Meksyku nie da się sprzedać. Każda z tych pomyłek kosztuje tygodnie, czasem miesiące."
+   "h": "Najwięcej czasu traci się na robienie kroków w złej kolejności. Typowe przykłady to projekt etykiety zlecony przed sprawdzeniem wymagań normy, kod taryfowy zmieniony po jednej stronie bez poinformowania drugiej albo próbki do badań wysłane w wersji, której w Meksyku nie da się sprzedać. Każda z tych pomyłek kosztuje tygodnie, czasem miesiące."
   },
   {
    "t": "p",
@@ -369,7 +369,7 @@
   }
  ],
  "art.2.aktualizacja": "4 października 2026",
- "art.2.skrot": "Punktem wyjścia jest kod taryfowy. Jeśli figuruje w załączniku 2.4.1, urząd celny sprawdza zgodność z normą już przy odprawie. Brak kodu na tej liście nie oznacza jednak, że norma nie obowiązuje – część norm dotyczy produktów w sprzedaży i jest egzekwowana na rynku. Europejskie certyfikaty i znak CE pomagają w dokumentacji, ale nie zastępują meksykańskiej procedury.",
+ "art.2.skrot": "Punktem wyjścia jest kod taryfowy. Jeśli figuruje w załączniku 2.4.1, urząd celny sprawdza zgodność z normą już przy odprawie. Brak kodu na tej liście nie oznacza jednak, że norma nie obowiązuje. Część norm dotyczy produktów w sprzedaży i jest egzekwowana na rynku. Europejskie certyfikaty i znak CE pomagają w dokumentacji, ale nie zastępują meksykańskiej procedury.",
  "art.2.tresc": [
   {
    "t": "p",
@@ -465,7 +465,7 @@
   },
   {
    "t": "p",
-   "h": "Importer odpowiada przed urzędem celnym za to, co zgłasza. Płaci cło i podatki i ponosi skutki błędów w kodzie, dokumentach czy etykiecie. Od 2026 roku za import bez wykazania wymaganej zgodności z normą grozi grzywna od 250 do 300% wartości towaru, więc dobry importer będzie zadawał dużo pytań o dokumenty. To dobry znak."
+   "h": "Importer odpowiada przed urzędem celnym za to, co zgłasza. Płaci cło i podatki oraz ponosi skutki błędów w kodzie, dokumentach czy etykiecie. Od 2026 roku za import bez wykazania wymaganej zgodności z normą grozi grzywna od 250 do 300% wartości towaru, więc dobry importer będzie zadawał dużo pytań o dokumenty. To dobry znak."
   },
   {
    "t": "p",
@@ -494,7 +494,7 @@
  "art.5.tresc": [
   {
    "t": "p",
-   "h": "Ten sam produkt z Polski może wjechać do Meksyku bez cła albo zapłacić kilkadziesiąt procent. Różnicę często robi jeden dokument. Od 2000 roku handel między Unią Europejską a Meksykiem opiera się na umowie o wolnym handlu, w Meksyku nazywanej TLCUEM. Dzięki niej wiele towarów z Unii wjeżdża do Meksyku bez cła albo z obniżoną stawką, ale tylko wtedy, gdy towarowi towarzyszy dowód pochodzenia. Bez niego obowiązuje stawka ogólna, która od początku 2026 roku jest dla wielu towarów wysoka i potrafi sięgać kilkudziesięciu procent."
+   "h": "Ten sam produkt z Polski może wjechać do Meksyku bez cła albo zapłacić kilkadziesiąt procent. O różnicy często decyduje jeden dokument. Od 2000 roku handel między Unią Europejską a Meksykiem opiera się na umowie o wolnym handlu, w Meksyku nazywanej TLCUEM. Dzięki niej wiele towarów z Unii wjeżdża do Meksyku bez cła albo z obniżoną stawką, ale tylko wtedy, gdy towarowi towarzyszy dowód pochodzenia. Bez niego obowiązuje stawka ogólna, która od początku 2026 roku jest dla wielu towarów wysoka i potrafi sięgać kilkudziesięciu procent."
   },
   {
    "t": "p",
@@ -522,7 +522,7 @@
   },
   {
    "t": "p",
-   "h": "Nie wszystkie towary z Unii są dziś zwolnione z cła. Część kodów płaci pełną albo tylko obniżoną stawkę. Internetowe kalkulatory ceł nie zawsze to uwzględniają, dlatego stawkę sprawdzamy w tekście przepisów i u agenta celnego."
+   "h": "Nie wszystkie towary z Unii są dziś zwolnione z cła. Dla części kodów obowiązuje pełna albo tylko obniżona stawka. Internetowe kalkulatory ceł nie zawsze to uwzględniają, dlatego stawkę sprawdzamy w tekście przepisów i u agenta celnego."
   },
   {
    "t": "p",
@@ -576,7 +576,7 @@
   },
   {
    "t": "p",
-   "h": "Mimo to przy pierwszych dostawach często się opłaca, bo jej koszt jest niewielki w porównaniu z możliwą grzywną. Może o nią wystąpić także producent albo firma handlowa, więc nie trzeba mieć jeszcze importera. Jednostka sprawdza etykietę wzrokowo, czy są na niej wszystkie wymagane informacje we właściwej formie. Nie bada produktu w laboratorium, więc za wartości na etykiecie nadal odpowiada ten, kto je przygotował."
+   "h": "Mimo to przy pierwszych dostawach często się opłaca, bo jej koszt jest niewielki w porównaniu z możliwą grzywną. Może o nią wystąpić także producent albo firma handlowa, więc nie trzeba mieć jeszcze importera. Jednostka sprawdza wzrokowo, czy na etykiecie są wszystkie wymagane informacje we właściwej formie. Nie bada produktu w laboratorium, więc za wartości na etykiecie nadal odpowiada ten, kto je przygotował."
   },
   {
    "t": "p",
@@ -599,7 +599,7 @@
  "art.7.tresc": [
   {
    "t": "p",
-   "h": "W Meksyku często słyszy się, że certyfikat NOM może mieć tylko firma meksykańska, więc zagraniczny producent musi go zrobić na swojego importera. Nie zawsze tak jest. Przepisy części norm pozwalają, żeby posiadaczem certyfikatu był producent z innego kraju, pod warunkiem że ma w Meksyku przedstawiciela prawnego."
+   "h": "W Meksyku często słyszy się, że certyfikat NOM może mieć tylko firma meksykańska, więc zagraniczny producent musi go uzyskać na swojego importera. Nie zawsze tak jest. Przepisy części norm pozwalają, żeby posiadaczem certyfikatu był producent z innego kraju, pod warunkiem że ma w Meksyku przedstawiciela prawnego."
   },
   {
    "t": "p",
@@ -632,7 +632,7 @@
   },
   {
    "t": "p",
-   "h": "Najważniejsza zmiana dotyczy kar. Za import bez wykazania wymaganej zgodności z wymaganiami pozataryfowymi, w tym z normami meksykańskimi NOM, grzywna wynosiła do końca 2025 roku od 70 do 100% wartości handlowej towaru, a normy dotyczące informacji handlowej były z niej wyłączone. Od 1 stycznia 2026 roku wynosi od 250 do 300% wartości, a wyłączenia już nie ma. Błąd na etykiecie, który wcześniej traktowano łagodniej, może dziś kosztować od dwóch i pół do trzech razy więcej niż sam towar. Wzrosły też grzywny za błędne dane w deklaracji wartości i za opóźnienia w przedstawieniu dokumentów."
+   "h": "Najważniejsza zmiana dotyczy kar. Za import bez wykazania zgodności z regulacjami pozataryfowymi, w tym z normami meksykańskimi NOM, grzywna wynosiła do końca 2025 roku od 70 do 100% wartości handlowej towaru, a normy dotyczące informacji handlowej były z niej wyłączone. Od 1 stycznia 2026 roku wynosi od 250 do 300% wartości, a wyłączenia już nie ma. Błąd na etykiecie, który wcześniej traktowano łagodniej, może dziś kosztować od dwóch i pół do trzech razy więcej niż sam towar. Wzrosły też grzywny za błędne dane w deklaracji wartości i za opóźnienia w przedstawieniu dokumentów."
   },
   {
    "t": "p",
@@ -640,7 +640,7 @@
   },
   {
    "t": "p",
-   "h": "Importer musi prowadzić elektroniczną ewidencję zapasów i teczkę dokumentów do każdej operacji, z fakturami, umowami, dokumentami dotyczącymi wartości i potwierdzeniami płatności. Dane w zgłoszeniu celnym można poprawić tylko przed wyborem do kontroli. Nowy przepis pozwala za to zastosować preferencję celną także po odprawie, w terminach wynikających z umowy handlowej."
+   "h": "Importer musi prowadzić elektroniczną ewidencję zapasów i teczkę dokumentów do każdej operacji, z fakturami, umowami, dokumentami dotyczącymi wartości i potwierdzeniami płatności. Dane w zgłoszeniu celnym można poprawić tylko przed wytypowaniem towaru do kontroli. Nowy przepis pozwala za to zastosować preferencję celną także po odprawie, w terminach wynikających z umowy handlowej."
   },
   {
    "t": "p",
@@ -709,7 +709,7 @@
  "zas.targi.7.termin": "11–12 lis 2026",
  "zas.targi.7.miejsce": "Aguascalientes · FICOTRECE",
  "zas.targi.7.branza": "Motoryzacja, Przemysł wytwórczy, Metal i odlewnictwo, Tworzywa sztuczne",
- "zas.targi.7.opis": "Umówione spotkania B2B między kupcami a dostawcami łańcucha motoryzacyjnego. Dla europejskich firm przemysłowych szukających odbiorców w sektorze auto.",
+ "zas.targi.7.opis": "Umówione spotkania B2B między kupcami a dostawcami łańcucha motoryzacyjnego. Dla europejskich firm przemysłowych szukających odbiorców w branży motoryzacyjnej.",
  "zas.targi.7.link": "https://auto.capim.com.mx",
  "zas.targi.7.polecamy": "tak",
  "zas.targi.8.nazwa": "Expo Proveedores del Transporte y Logística 2027",
@@ -861,7 +861,7 @@
     "<strong>PROFECO</strong> – federalny urząd ochrony konsumentów. Kontroluje między innymi zgodność produktów z normami na rynku.",
     "<strong>RFC</strong> – meksykański numer identyfikacji podatkowej.",
     "<strong>SAT</strong> – meksykański urząd skarbowy, odpowiedzialny także za cła.",
-    "<strong>SENASICA</strong> – federalna służba zdrowia zwierząt i roślin oraz bezpieczeństwa żywności pochodzenia rolnego, podlegająca ministerstwu rolnictwa.",
+    "<strong>SENASICA</strong> – federalna służba zdrowia zwierząt i roślin oraz bezpieczeństwa żywności pochodzenia rolnego, podlegająca Ministerstwu Rolnictwa.",
     "<strong>TLCUEM</strong> – umowa o wolnym handlu między Unią Europejską a Meksykiem, obowiązująca od 2000 roku.",
     "<strong>UMA</strong> – jednostka, na podstawie której w Meksyku liczy się grzywny i opłaty. W 2026 roku wynosi 117,31 pesos.",
     "<strong>Unidad de inspección / Unidad de verificación</strong> – akredytowana jednostka inspekcyjna lub weryfikująca, która sprawdza zgodność, na przykład etykiet, i wystawia dokumenty takie jak constancia albo dictamen.",

@@ -413,3 +413,42 @@ a.card:hover h2{text-decoration:underline;text-underline-offset:4px;text-decorat
 /* ===== Kontakt: godzina w Monterrey i w Polsce ===== */
 .clock{margin-top:10px;font-size:15px;color:var(--ink-2)}
 .clock b{font-weight:500;color:var(--navy);font-variant-numeric:tabular-nums}
+
+/* ===== Kolory, wariant B (12.2026): te same kolory marki, inne proporcje =====
+   Różane tło (jak ląd na mapie) zamiast zimnej mgły, karmazyn w działaniach (przyciski, numeracja, linie),
+   jaśniejszy karmazyn (--cr-d) tylko na granacie. Odstępstwa od księgi v2.0 - do zapisania w księdze 2.1. */
+:root{--cr:#a12b43;--cr-hover:#82283a;--cr-d:#e0566b;--mist:#f7eeec;--rule:#e6d6d3;--meta:#5f6a75;--gradient-crimson:linear-gradient(90deg,var(--cr-hover),var(--cr))}
+::selection{background:var(--cr);color:#fff}
+.btn-p,.on-dark .btn-p,.svc-cta .btn{background:var(--cr);color:#fff}
+.btn-p:hover,.on-dark .btn-p:hover,.svc-cta .btn:hover{background:var(--cr-hover);color:#fff}
+.on-dark .btn-p:focus-visible{outline-color:#fff}
+.nav a:hover,.nav a[aria-current]{border-bottom-color:var(--cr)}
+.site-head.dark .nav a:hover,.site-head.dark .nav a[aria-current]{border-bottom-color:var(--cr-d)}
+.rule,.accent{background:var(--cr)}
+.steps li::before{color:var(--cr)}
+.fact::before,.summary::before{background:var(--cr)}
+.kb-col{border-top-color:var(--cr)}
+.path{border-top:3px solid var(--cr)}
+.card{border-top:3px solid var(--navy);transition:border-color .15s}
+a.card:hover{border-color:var(--slate);border-top-color:var(--cr)}
+.tabs a[aria-current]{border-bottom-color:var(--cr)}
+.svc-path a[aria-current]{box-shadow:inset 0 -3px 0 var(--cr-d)}
+.svc-toc a:hover{border-left-color:var(--cr)}
+.prose li::marker,.svc-result li::marker{color:var(--cr)}
+.faq details[open] summary::after{border-color:var(--cr)}
+.rec{color:var(--cr);border-color:var(--cr)}
+.chip[aria-pressed="true"]{box-shadow:inset 0 -3px 0 var(--cr-d)}
+.cta-band{border-top:3px solid var(--cr)}
+.page-head{background:var(--mist)}
+.page-head.has-tabs .tabs{border-bottom-color:var(--rule)}
+html .m-route,html .m-ring{stroke:var(--cr)}
+html .m-cap,html .m-hq{fill:var(--cr)}
+html .mv-main{stroke:var(--cr)}
+
+/* nagłówek stron usług: ta sama wysokość na każdej z 6 usług, żeby pasek usług nie skakał przy przełączaniu.
+   Tytuł w jednej linii (najdłuższy, „Przygotowanie produktu…”, mieści się od 900 px w PL/ES/EN),
+   opis ma zawsze miejsce na 3 linie (najdłuższe opisy mają 3). Na telefonie pasek przewija się w bok, wysokość może się różnić. */
+@media (min-width:900px){
+  .svc-head h1{max-width:none;white-space:nowrap}
+  .svc-head .lead{max-width:820px;min-height:calc(1.5em * 3)}
+}
