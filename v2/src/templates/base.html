@@ -34,8 +34,8 @@
 <a class="skip" href="#tresc">{{ ui.skip }}</a>
 <header class="site-head{% if dark_header %} dark on-dark{% endif %}" id="top">
 <div class="wrap">
-<a class="logo" href="{{ url('home') }}" aria-label="ERVOY, {{ ui.home }}"><picture><source media="(max-width:600px)" srcset="/assets/ERVOY_Icon_Primary.svg"><img src="/assets/{% if dark_header %}ERVOY_Wordmark_OnDark.svg{% else %}ERVOY_Wordmark_Primary.svg{% endif %}" alt="{{ t('stopka.alt.logo') }}" width="180" height="34"></picture></a>
-<nav class="nav" aria-label="{{ ui.nav }}" id="nav"><img class="nav-mark" src="/assets/{% if dark_header %}ERVOY_Wordmark_OnDark.svg{% else %}ERVOY_Wordmark_Primary.svg{% endif %}" alt="" width="160" height="30"><ul>
+<a class="logo" href="{{ url('home') }}" aria-label="ERVOY, {{ ui.home }}"><img src="/assets/{% if dark_header %}ERVOY_Wordmark_OnDark.svg{% else %}ERVOY_Wordmark_Primary.svg{% endif %}" alt="{{ t('stopka.alt.logo') }}" width="180" height="34"></a>
+<nav class="nav" aria-label="{{ ui.nav }}" id="nav"><ul>
 {% for key, label in nav %}<li><a href="{{ url(key) }}"{% if section == key %} aria-current="page"{% endif %}>{{ label }}</a></li>
 {% endfor %}</ul></nav>
 <div class="langs" aria-label="{{ ui.langs }}">

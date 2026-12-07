@@ -84,8 +84,8 @@ p{margin:0}
   .head-cta{padding:16px 0 8px}
   .head-cta .btn{width:100%}
 }
-.nav-mark{display:none}
-@media (max-width:600px){.logo img{width:40px;height:40px}.site-head.open .nav-mark{display:block;width:160px;height:auto;margin:8px 0 16px}}
+@media (max-width:600px){.logo img{width:132px;height:auto}}
+@media (max-width:360px){.logo img{width:100px}}
 @media (max-width:480px){.langs a span{display:none}.site-head .wrap{gap:10px 8px}.langs a{padding:0 4px}.menu-btn{margin-left:4px}}
 
 /* sekcje */
