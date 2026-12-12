@@ -13,15 +13,15 @@
  "pasek.h2": "Zacznijmy od rozmowy o Twoim produkcie",
  "pasek.tekst": "Pierwsza konsultacja jest bezpłatna. Opowiesz nam, co produkujesz i jak wyobrażasz sobie sprzedaż w Meksyku, a my powiemy, co trzeba przygotować i w czym możemy pomóc. Ofertę przygotowujemy dopiero wtedy, gdy dobrze zrozumiemy Twój produkt.",
  "pasek.przycisk": "Umów darmową konsultację",
- "stopka.opis": "ERVOY przygotowuje produkty europejskich firm do sprzedaży w Meksyku i pomaga znaleźć tu odbiorców.\nSiedziba spółki mieści się w Monterrey.",
+ "stopka.opis": "ERVOY przygotowuje produkty europejskich firm do eksportu i sprzedaży w Meksyku i pomaga znaleźć tu odbiorców.\nSiedziba spółki mieści się w Monterrey.",
  "stopka.prawne": "GRUPO VOES, S.A. de C.V. · Monterrey, Nuevo León, México",
  "stopka.marka": "Marka GRUPO VOES, S.A. de C.V.",
  "stopka.polityka": "Polityka prywatności",
- "stopka.og.tytul": "ERVOY: rynek meksykański dla firm z Europy",
+ "stopka.og.tytul": "ERVOY: eksport do Meksyku dla firm z Europy",
  "stopka.og.opis": "Badanie rynku, normy meksykańskie NOM, etykiety, import i lokalna reprezentacja w Meksyku. Spółka z siedzibą w Monterrey, zespół w Meksyku i w Polsce.",
  "stopka.alt.logo": "ERVOY",
  "home.seo.tytul": "Eksport do Meksyku dla firm z Europy | ERVOY",
- "home.seo.opis": "Pomagamy europejskim producentom wejść na rynek meksykański: badanie rynku, normy meksykańskie NOM, etykiety, import i dystrybutorzy. Bezpłatna konsultacja.",
+ "home.seo.opis": "Pomagamy europejskim producentom w eksporcie do Meksyku: badanie rynku, normy meksykańskie NOM, etykiety, import i dystrybutorzy. Bezpłatna konsultacja.",
  "home.hero.label": "Europejskie firmy. Meksykańskie możliwości.",
  "home.hero.h1": "Reprezentujemy europejskie firmy w Meksyku\ni przygotowujemy ich produkty do sprzedaży.",
  "home.hero.sub": "Na podstawie umowy jesteśmy lokalnym przedstawicielem Twojej firmy w kontaktach z klientami, dystrybutorami i urzędami. Dzięki temu na początek nie musisz zakładać własnej spółki w Meksyku. Ustalamy kod taryfowy, sprawdzamy wymagania norm meksykańskich NOM, pomagamy przygotować etykietę po hiszpańsku i przejść przez formalności importowe. Pomagamy też znaleźć odbiorców.",
@@ -48,7 +48,7 @@
  "home.fakty.tekst": "Siedzibę mamy w Monterrey, zespół w Meksyku i w Polsce. Prowadząc Simple Made Blinds Mexico i Polaca Foods, sami przeszliśmy przez normy, etykiety, import i szukanie odbiorców. Z tej praktyki korzystamy przy produktach klientów.",
  "home.fakty.link": "Więcej o nas",
  "home.wiedza.label": "Baza wiedzy",
- "home.wiedza.h2": "Co warto wiedzieć przed wejściem do Meksyku",
+ "home.wiedza.h2": "Co warto wiedzieć przed eksportem do Meksyku",
  "home.wiedza.lead": "Artykuły o normach meksykańskich NOM, kodach taryfowych, imporcie i etykietach, każdy z podstawą prawną i datą aktualizacji.",
  "home.wiedza.link": "Przejdź do bazy wiedzy",
  "home.wiedza.kol1": "Na początek",
@@ -133,8 +133,8 @@
  "u3.wynik.lista.2": "partnera na miejscu do kontaktów z klientami, dystrybutorami, jednostką certyfikującą i agentem celnym",
  "u3.wynik.lista.3": "start sprzedaży bez zakładania własnej spółki",
  "u3.wynik.lista.4": "pomoc w przeniesieniu zadań do Twojej firmy, gdy zdecydujesz się na własną spółkę",
- "u4.seo.tytul": "Import do Meksyku i logistyka | ERVOY",
- "u4.seo.opis": "Pomagamy przygotować proces importu do Meksyku, dobrać odpowiednich partnerów i koordynować pierwsze dostawy z Europy.",
+ "u4.seo.tytul": "Eksport do Meksyku: import i logistyka | ERVOY",
+ "u4.seo.opis": "Pomagamy przygotować eksport z Europy i import do Meksyku: dokumenty, odprawa, partnerzy logistyczni i koordynacja pierwszych dostaw.",
  "u4.label": "Usługi",
  "u4.h1": "Import i logistyka",
  "u4.lead": "Pierwsza dostawa do Meksyku wymaga dobrej organizacji i przygotowania dokumentów jeszcze przed wysyłką. Pomagamy zaplanować cały proces i skoordynować zaangażowanych partnerów.",
@@ -203,7 +203,7 @@
  "proces.h2.partnerzy": "Z kim współpracujemy",
  "proces.partnerzy.p1": "Część działań mogą wykonywać tylko uprawnione podmioty. Odprawy celne prowadzą licencjonowani agenci celni, a certyfikację i badania realizują akredytowane jednostki i laboratoria działające w Meksyku. Współpracujemy ze sprawdzonymi partnerami i dobieramy ich do rodzaju produktu oraz konkretnego projektu.",
  "proces.partnerzy.p2": "Dla Ciebie oznacza to jeden punkt kontaktu. To my koordynujemy współpracę, zbieramy informacje, monitorujemy kolejne etapy i informujemy Cię o tym, co dzieje się z projektem.",
- "wiedza.seo.tytul": "Baza wiedzy o rynku meksykańskim | ERVOY",
+ "wiedza.seo.tytul": "Eksport do Meksyku i rynek meksykański: baza wiedzy | ERVOY",
  "wiedza.seo.opis": "Normy meksykańskie NOM, cła, import i etykiety. Praktyczna wiedza o sprzedaży w Meksyku dla europejskich producentów, którzy planują wejście na ten rynek.",
  "wiedza.label": "Baza wiedzy",
  "wiedza.h1": "Wiedza, która pomaga przygotować produkt do rynku meksykańskiego",
@@ -227,7 +227,7 @@
  "wiedza.et.cta.h2": "Masz pytanie o swój produkt?",
  "wiedza.et.cta.tekst": "Przepisy często zależą od rodzaju produktu i jego klasyfikacji. Opowiedz nam o swoim, a sprawdzimy, które wymagania go dotyczą. Pierwsza konsultacja jest bezpłatna.",
  "art.1.tytul": "Jak rozpocząć sprzedaż produktu w Meksyku: pierwsze kroki",
- "art.1.zapowiedz": "Od czego zacząć, jeśli planujesz sprzedaż w Meksyku? Pokazujemy kolejność działań, najważniejsze decyzje i miejsca, w których producenci najczęściej tracą czas.",
+ "art.1.zapowiedz": "Od czego zacząć, jeśli planujesz eksport do Meksyku? Pokazujemy kolejność działań, najważniejsze decyzje i miejsca, w których producenci najczęściej tracą czas.",
  "art.2.tytul": "Normy meksykańskie NOM: jak sprawdzić, czy dotyczą Twojego produktu",
  "art.2.zapowiedz": "Czym są Normas Oficiales Mexicanas, kiedy obowiązują i jak ustalić, które wymagania dotyczą konkretnego produktu.",
  "art.3.tytul": "Kod taryfowy produktu: dlaczego jest tak ważny",
@@ -356,6 +356,10 @@
   {
    "t": "p",
    "h": "Sam transport jest zwykle najmniejszym zmartwieniem. Kontener z Gdyni do Veracruz albo Altamiry płynie mniej więcej od trzech do pięciu tygodni."
+  },
+  {
+   "t": "p",
+   "h": "Pełną listę rzeczy do przygotowania przed pierwszą wysyłką zebraliśmy w artykule <a href=\"/baza-wiedzy/eksport-do-meksyku/\">Eksport do Meksyku: co przygotować przed pierwszą wysyłką</a>."
   }
  ],
  "art.1.podstawa": [
@@ -877,5 +881,132 @@
     "Decyzja nr 2/2000 Wspólnej Rady UE–Meksyk, załącznik III"
    ]
   }
- ]
+ ],
+ "art.8.tytul": "Eksport do Meksyku: co przygotować przed pierwszą wysyłką",
+ "art.8.zapowiedz": "Co przygotować przed eksportem do Meksyku: kod taryfowy, normy meksykańskie NOM, importer, etykieta, cena po odprawie i dokumenty. Na końcu lista do odhaczenia.",
+ "art.8.aktualizacja": "9 grudnia 2026",
+ "art.8.skrot": "Eksport do Meksyku zaczyna się na długo przed wysyłką. Zanim towar wyjedzie z Polski, musisz znać kod taryfowy i normy meksykańskie NOM dla produktu, mieć w Meksyku importera, etykietę po hiszpańsku, policzoną cenę po odprawie i komplet dokumentów po obu stronach. Najdrożej płacą firmy, które najpierw wysyłają towar, a potem szukają importera.",
+ "art.8.tresc": [
+  {
+   "t": "p",
+   "h": "Z polskiej strony eksport do Meksyku wygląda jak sprzedaż do każdego innego kraju spoza Unii: faktura, zgłoszenie wywozowe, transport. Różnica jest po drugiej stronie oceanu. Meksykański urząd celny sprawdza przy odprawie rzeczy, o które polski spedytor zwykle nie pyta: normy, etykietę po hiszpańsku i rejestracje importera. Kontener bez nich stoi w porcie, a za postój ktoś płaci."
+  },
+  {
+   "t": "h3",
+   "h": "Kod taryfowy i normy meksykańskie NOM"
+  },
+  {
+   "t": "p",
+   "h": "Wszystko zaczyna się od kodu taryfowego. Pierwsze sześć cyfr jest wspólne z kodem używanym w Unii, ale meksykańska taryfa ma ich dziesięć: osiem cyfr pozycji (fracción arancelaria) i dwie cyfry NICO. Od kodu zależą stawka cła, normy sprawdzane przy odprawie i rejestry, których potrzebuje importer. Jak go ustalić, piszemy w artykule <a href=\"/baza-wiedzy/kod-taryfowy/\">o kodzie taryfowym</a>."
+  },
+  {
+   "t": "p",
+   "h": "Z kodem w ręku sprawdzasz normy. Część produktów musi spełnić obowiązkowe normy meksykańskie NOM – czasem chodzi tylko o etykietę, czasem o certyfikat wydany po badaniach w Meksyku. Znak CE tego nie zastępuje. Jeśli produkt potrzebuje certyfikatu, to właśnie ten etap ustawia termin pierwszej wysyłki. Więcej w artykule <a href=\"/baza-wiedzy/normy-nom/\">o normach meksykańskich NOM</a>."
+  },
+  {
+   "t": "h3",
+   "h": "Kto będzie importerem"
+  },
+  {
+   "t": "p",
+   "h": "Polska firma bez meksykańskiego numeru podatkowego RFC nie zgłosi sama towaru do odprawy. Importerem musi być ktoś zarejestrowany w Meksyku: dystrybutor, firma importująca na zlecenie albo Twoja własna spółka. Dlatego warunek DDP, na pierwszy rzut oka najwygodniejszy dla klienta, w Meksyku nie zadziała, dopóki po tamtej stronie nie ma importera. Możliwości opisujemy w artykule <a href=\"/baza-wiedzy/importer/\">Importer w Meksyku: kto może nim być</a>."
+  },
+  {
+   "t": "h3",
+   "h": "Etykieta po hiszpańsku"
+  },
+  {
+   "t": "p",
+   "h": "Produkty dla konsumentów muszą mieć informacje handlowe po hiszpańsku, a przy wielu kodach taryfowych urząd celny sprawdza etykietę już w porcie. Ogólne zasady dla towarów nieżywnościowych podaje norma NOM-050-SCFI. Żywność i napoje mają własną normę NOM-051, z czarnymi ośmiokątami ostrzegawczymi. Etykietę zatwierdź, zanim zamówisz druk opakowań, bo poprawki po wydruku kosztują najwięcej. Szczegóły dla żywności: <a href=\"/baza-wiedzy/etykieta-zywnosci/\">Etykieta żywności w Meksyku</a>."
+  },
+  {
+   "t": "h3",
+   "h": "Cena po odprawie"
+  },
+  {
+   "t": "p",
+   "h": "Meksykański kupiec nie porównuje Twojej ceny fabrycznej, tylko cenę towaru w magazynie w Meksyku albo na półce. Po drodze dochodzą transport i ubezpieczenie, cło, opłata celna DTA, 16% IVA liczone od wartości celnej powiększonej o cło i DTA, wynagrodzenie agencji celnej, a potem marża importera i dystrybutora. Przy części produktów, na przykład alkoholu, napojach słodzonych czy wysokokalorycznych przekąskach, płaci się jeszcze podatek IEPS."
+  },
+  {
+   "t": "p",
+   "h": "Umowa między Unią a Meksykiem pozwala wwozić wiele towarów z Polski bez cła, ale tylko z poprawnym dowodem pochodzenia. Bez niego płaci się pełną stawkę, nawet za towar w całości wyprodukowany w Polsce. Opisujemy to w artykule <a href=\"/baza-wiedzy/pochodzenie-i-clo/\">Pochodzenie towaru i cło w handlu UE–Meksyk</a>."
+  },
+  {
+   "t": "h3",
+   "h": "Dokumenty po polskiej stronie"
+  },
+  {
+   "t": "p",
+   "h": "Tę część zna każdy, kto eksportował już poza Unię. Przed pierwszą wysyłką potrzebujesz:"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "numeru EORI,",
+    "zgłoszenia wywozowego w systemie AES, zwykle składanego przez agencję celną albo spedytora,",
+    "komunikatu IE-599, który potwierdza wywóz i pozwala zastosować stawkę 0% VAT,",
+    "dowodu pochodzenia: deklaracji na fakturze (przy przesyłce do 6000 euro może ją złożyć każdy eksporter, powyżej – upoważniony eksporter) albo świadectwa EUR.1,",
+    "faktury handlowej i listy pakunkowej."
+   ]
+  },
+  {
+   "t": "p",
+   "h": "Fakturę wystaw po angielsku albo po hiszpańsku. Meksykańskie przepisy celne dopuszczają poza hiszpańskim dokumenty po angielsku i francusku, dokument po polsku wymaga tłumaczenia. Opis towaru musi przy tym pozwolić agencji celnej dopasować go do kodu taryfowego. Drewniane palety i skrzynie muszą być poddane obróbce i oznakowane zgodnie z międzynarodowym standardem ISPM 15, który Meksyk przyjął w normie NOM-144-SEMARNAT."
+  },
+  {
+   "t": "h3",
+   "h": "Transport i pierwsza dostawa"
+  },
+  {
+   "t": "p",
+   "h": "Towar z Europy płynie zwykle do portów nad Zatoką Meksykańską, do Veracruz albo Altamiry. Sam rejs trwa kilka tygodni, do tego dochodzą odprawa w porcie i transport do magazynu. Pierwszą dostawę planuj z zapasem: przy pierwszej odprawie często wychodzą braki w dokumentach, których nikt wcześniej nie zebrał. Jak to organizujemy, opisujemy na stronie <a href=\"/uslugi/import-i-logistyka/\">Import i logistyka</a>."
+  },
+  {
+   "t": "h3",
+   "h": "Znak towarowy w Meksyku"
+  },
+  {
+   "t": "p",
+   "h": "W Meksyku markę chroni ten, kto pierwszy zgłosi ją w urzędzie IMPI, a nie ten, kto pierwszy jej używa. Rejestracja w Polsce ani znak unijny tam nie działają. Zgłoszenie złóż, zanim zaczniesz rozmawiać z dystrybutorami – bezpośrednio w IMPI albo przez system madrycki."
+  },
+  {
+   "t": "h3",
+   "h": "Lista przed pierwszą wysyłką do Meksyku"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "kod taryfowy jest ustalony po polskiej i po meksykańskiej stronie,",
+    "wiesz, które normy meksykańskie NOM dotyczą produktu, i masz wymagane certyfikaty,",
+    "importer ma RFC i wpis do rejestru importerów, a jeśli kod tego wymaga – także do rejestru sektorowego,",
+    "etykieta po hiszpańsku jest zatwierdzona, zanim pójdzie do druku,",
+    "znasz cenę produktu po odprawie i marże w kanale sprzedaży,",
+    "dowód pochodzenia jest przygotowany, a faktura ma opis towaru po angielsku albo hiszpańsku,",
+    "warunki dostawy (Incoterms) są uzgodnione z importerem,",
+    "znak towarowy jest zgłoszony w IMPI."
+   ]
+  },
+  {
+   "t": "p",
+   "h": "Jeśli któregoś punktu nie możesz jeszcze odhaczyć, od niego zacznij. W jakiej kolejności podejmować te decyzje, piszemy w artykule <a href=\"/baza-wiedzy/pierwsze-kroki/\">Jak rozpocząć sprzedaż produktu w Meksyku</a>."
+  }
+ ],
+ "art.8.podstawa": [
+  {
+   "t": "ul",
+   "items": [
+    "Ley Aduanera (meksykańska ustawa celna), w brzmieniu obowiązującym od 1 stycznia 2026",
+    "Ley de los Impuestos Generales de Importación y de Exportación (taryfa celna, kody NICO)",
+    "Reglas Generales de Comercio Exterior para 2026 (m.in. reguła 3.1.5: język dokumentów)",
+    "Decyzja nr 2/2000 Wspólnej Rady UE–Meksyk, załącznik III (reguły pochodzenia, deklaracja na fakturze)",
+    "NOM-050-SCFI-2004 (informacje handlowe na etykiecie produktów)",
+    "NOM-144-SEMARNAT-2017 (drewniane opakowania, odpowiednik ISPM 15)",
+    "Ley Federal de Protección a la Propiedad Industrial (rejestracja znaków towarowych w IMPI)",
+    "Ustawa z 11 marca 2004 r. o podatku od towarów i usług, art. 41 ust. 6 i 6a (stawka 0% w eksporcie)"
+   ]
+  }
+ ],
+ "art.8.slowa": "eksport do Meksyku, eksport z Polski do Meksyku, eksport Meksyk, jak eksportować do Meksyku, dokumenty eksportowe Meksyk",
+ "faq.10.pytanie": "Od czego zacząć eksport do Meksyku?",
+ "faq.10.odpowiedz": "Od kodu taryfowego produktu i sprawdzenia, czy dotyczą go normy meksykańskie NOM. Potem trzeba ustalić, kto w Meksyku będzie importerem, przygotować etykietę po hiszpańsku i policzyć cenę po odprawie. Dopiero z tą wiedzą warto rozmawiać z odbiorcami."
 }

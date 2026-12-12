@@ -19,7 +19,7 @@ from markupsafe import Markup
 
 sys.path.insert(0, str(Path(__file__).parent))
 import hero  # noqa: E402
-from site_config import (ARTICLES, BING_VERIFY, DEFAULT, INDEXNOW_KEY, LEGAL_LINKS, HREFLANG, HTML_LANG, X_DEFAULT, LANGS, OG_LOCALE, PREFIX, RESOURCES, ROUTES,  # noqa: E402
+from site_config import (ARTICLES, BING_VERIFY, KNOWS_ABOUT, LINKEDIN, ONLY_LANGS, DEFAULT, INDEXNOW_KEY, LEGAL_LINKS, HREFLANG, HTML_LANG, X_DEFAULT, LANGS, OG_LOCALE, PREFIX, RESOURCES, ROUTES,  # noqa: E402
                          SERVICES, SITE, UI, UPDATES, WHATSAPP)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -34,6 +34,11 @@ FLAGS = {
     'en': '<svg viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#012169"/><path d="M0 0l20 14M20 0 0 14" stroke="#fff" stroke-width="2.6"/><path d="M0 0l20 14M20 0 0 14" stroke="#c8102e" stroke-width="1.2"/><path d="M10 0v14M0 7h20" stroke="#fff" stroke-width="4"/><path d="M10 0v14M0 7h20" stroke="#c8102e" stroke-width="2.2"/></svg>',
 }
 ICON_WA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.6 7.8c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.6 1 1.4 1.8 2.5 2.4.3.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.3.4.5 0 .5-.2 1.4-1.1 1.9-.8.4-1.9.5-3.7-.3a10 10 0 0 1-4.4-4.2c-.7-1.4-.6-2.5-.1-3.3z" fill="currentColor"/></svg>'
+
+
+def avail(key, code):
+    """Czy strona istnieje w danym języku (część artykułów jest tylko po polsku, zob. ONLY_LANGS)."""
+    return code in ONLY_LANGS.get(key, (code,))
 
 
 def slug(s):
@@ -267,6 +272,7 @@ def llms_txt(built):
            f'- Address: Cambridge 103, 64349 Monterrey, N.L., Mexico',
            f"- Email: {E.t('kontakt.firma.email')}",
            f"- Contact: {u(E, 'kontakt')}",
+           f'- LinkedIn: {LINKEDIN}',
            '- Company: ERVOY is a brand of GRUPO VOES, S.A. de C.V. (Monterrey, Mexico)',
            f"- Sister brands in GRUPO VOES: {E.t('marki.smb.nazwa')} (https://{E.t('marki.smb.link')}), "
            f"{E.t('marki.polaca.nazwa')} (https://{E.t('marki.polaca.link')})",
@@ -274,7 +280,7 @@ def llms_txt(built):
            'English (https://ervoy.mx/en/)', '', '## Services', '']
     out += [f"- [{E.t(f'home.uslugi.{i}.tytul')}]({u(E, k)}): {E.t(f'{k}.seo.opis')}" for i, k in enumerate(SERVICES, 1)]
     out += ['', '## Knowledge base', '']
-    out += [f"- [{E.t(f'{k}.tytul')}]({u(E, k)}): {E.t(f'{k}.zapowiedz')}" for k in ARTICLES + UPDATES]
+    out += [f"- [{E.t(f'{k}.tytul')}]({u(E, k)}): {E.t(f'{k}.zapowiedz')}" for k in ARTICLES + UPDATES if avail(k, E.code)]
     out += [f"- [{E.t(f'{k}.tytul')}]({u(E, k)}): {E.t(f'{k}.zapowiedz')}" for k in RESOURCES]
     out += ['', '## Company', '',
             f"- [{E.t('menu.o-nas')}]({u(E, 'onas')})", f"- [{E.t('menu.jak-pracujemy')}]({u(E, 'proces')})",
@@ -284,6 +290,7 @@ def llms_txt(built):
             L = built[code]
             out += [f'## {title}', '', f"- [{L.t('home.seo.tytul')}]({u(L, 'home')}): {L.t('home.seo.opis')}"]
             out += [f"- [{L.t(f'home.uslugi.{i}.tytul')}]({u(L, k)})" for i, k in enumerate(SERVICES, 1)]
+            out += [f"- [{L.t(f'{k}.tytul')}]({u(L, k)}): {L.t(f'{k}.zapowiedz')}" for k in ARTICLES if k in ONLY_LANGS and avail(k, code)]
             out += [f"- [{L.t('menu.baza-wiedzy')}]({u(L, 'wiedza')})", f"- [{L.t('menu.kontakt')}]({u(L, 'kontakt')})", '']
     return '\n'.join(out)
 
@@ -331,10 +338,10 @@ def build(langs):
             title, desc = seo or (L.t(f'{key}.seo.tytul'), L.t(f'{key}.seo.opis'))
             title = page_title(title)
             canonical = SITE + L.url(key)
-            alternates = [dict(hreflang=HREFLANG[c], href=SITE + L.url(key, c)) for c in LANGS if c in built]
-            if X_DEFAULT in built:
+            alternates = [dict(hreflang=HREFLANG[c], href=SITE + L.url(key, c)) for c in LANGS if c in built and avail(key, c)]
+            if len(alternates) > 1 and X_DEFAULT in built and avail(key, X_DEFAULT):
                 alternates.append(dict(hreflang='x-default', href=SITE + L.url(key, X_DEFAULT)))
-            lang_links = [dict(code=c, name=ui['lang_names'][c], flag=FLAGS[c], href=L.url(key, c), current=c == code) for c in LANGS]
+            lang_links = [dict(code=c, name=ui['lang_names'][c], flag=FLAGS[c], href=L.url(key if avail(key, c) else 'wiedza', c), current=c == code) for c in LANGS]
             jsonld = ctx.pop('jsonld', [])
             if key != 'home':
                 crumbs_ld = [dict(name=ui['home'], url=SITE + L.url('home'))] + [dict(name=c['label'], url=SITE + c['href']) for c in ctx.get('crumbs', [])] + [dict(name=ctx.get('h1', title), url=canonical)]
@@ -345,7 +352,7 @@ def build(langs):
                         seo_title=title, seo_desc=desc, og_title=title, og_desc=desc, canonical=canonical, alternates=alternates,
                         og_type='website', noindex=False, nav=nav, section=section, lang_links=lang_links, whatsapp=whatsapp,
                         css_hash=css_hash, js_hash=js_hash, services=SERVICES, icon_wa=Markup(ICON_WA), jsonld=[Markup(j) for j in jsonld],
-                        dark_header=False, no_band=False, band_h2=None, band_text=None, lang=code)
+                        dark_header=False, no_band=False, band_h2=None, band_text=None, lang=code, linkedin=LINKEDIN)
             base.update(ctx)
             out_path = OUT / PREFIX[code] / path / 'index.html'
             out_path.parent.mkdir(parents=True, exist_ok=True)
@@ -357,8 +364,9 @@ def build(langs):
         upcoming_fairs, past_fairs, fair_cats, fair_cities = fairs(L)
         gl_groups, gl_intro = glossary(L)
         # działy bazy wiedzy: targi i słownik mają własne zakładki (dawniej oba w dziale Zasoby)
+        articles = [k for k in ARTICLES if avail(k, code)]
         tabs = lambda cur: [dict(label=L.t(f'wiedza.dzial.{i}.nazwa'), href=L.url(k), count=n, current=k == cur)  # noqa: E731
-                            for i, (k, n) in enumerate([('wiedza', len(ARTICLES)), ('wiedza.akt', len(UPDATES)),
+                            for i, (k, n) in enumerate([('wiedza', len(articles)), ('wiedza.akt', len(UPDATES)),
                                                         ('zas.targi', len(upcoming_fairs)), ('zas.slownik', sum(len(g) for _, g in gl_groups))], 1)]
 
         org = {'@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID, 'name': 'ERVOY',
@@ -366,7 +374,7 @@ def build(langs):
                'description': L.t('home.seo.opis'), 'logo': SITE + '/apple-touch-icon.png', 'image': SITE + '/assets/og-image.png',
                'email': L.t('kontakt.firma.email'), 'telephone': '+' + digits(L.t('kontakt.osoba2.telefon')),
                'areaServed': [{'@type': 'Country', 'name': 'Mexico'}, {'@type': 'Place', 'name': 'European Union'}],
-               'knowsLanguage': ['es', 'pl', 'en'],
+               'knowsLanguage': ['es', 'pl', 'en'], 'knowsAbout': KNOWS_ABOUT[code], 'sameAs': [LINKEDIN],
                'parentOrganization': {'@type': 'Organization', 'name': 'GRUPO VOES', 'legalName': 'GRUPO VOES, S.A. de C.V.', 'brand': [
                    {'@type': 'Brand', 'name': 'ERVOY', 'url': SITE + L.url('home')},
                    {'@type': 'Brand', 'name': L.t('marki.smb.nazwa'), 'url': 'https://' + L.t('marki.smb.link')},
@@ -382,7 +390,7 @@ def build(langs):
         render('home', 'home.html', seo=(L.t('home.seo.tytul'), L.t('home.seo.opis')), dark_header=True,
                paths=[['u1'], ['u2', 'u4', 'u3'], ['u5', 'u6']], next_fairs=frows[:3], fairs_count=len(upcoming_fairs),
                hero_svg=Markup(hero_svg), map_href=map_href, hero_css=Markup(hero.CSS), panel_css=Markup(hero.panel_css(hero.PANEL_TIMES)),
-               teaser=ARTICLES[:3], jsonld=[json.dumps(org, ensure_ascii=False), json.dumps(
+               teaser=articles[:3], lead_art=articles[0], jsonld=[json.dumps(org, ensure_ascii=False), json.dumps(
                    {'@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE + L.url('home') + '#website', 'url': SITE + L.url('home'),
                     'name': 'ERVOY', 'inLanguage': HTML_LANG[code],
                     'publisher': {'@id': ORG_ID}}, ensure_ascii=False)])
@@ -427,13 +435,13 @@ def build(langs):
                     for j, k in enumerate(keys, 1)]
         common_kb = dict(label=L.t('wiedza.label'), h1=L.t('wiedza.h1'), leads=[L.t('wiedza.lead')], updated=None,
                          cards=None, steps=None, extra=None, crumb_here='')
-        render('wiedza', 'cards.html', section='wiedza', crumbs=[], tabs=tabs('wiedza'), kb_items=kb_items(ARTICLES),
+        render('wiedza', 'cards.html', section='wiedza', crumbs=[], tabs=tabs('wiedza'), kb_items=kb_items(articles),
                faq=faq, faq_title=L.t('faq.h2'), disclaimer=L.t('wiedza.zastrzezenie'), jsonld=[faq_ld], **common_kb)
         render('wiedza.akt', 'cards.html', section='wiedza', crumbs=[], tabs=tabs('wiedza.akt'), kb_items=kb_items(UPDATES),
                faq=None, faq_title='', disclaimer=None,
                seo=(f"{L.t('wiedza.dzial.2.nazwa')} | ERVOY", L.t('wiedza.dzial.2.opis')), **common_kb)
 
-        for group, dz in ((ARTICLES, 1), (UPDATES, 2)):
+        for group, dz in ((articles, 1), (UPDATES, 2)):
             for k in group:
                 title = L.t(f'{k}.tytul')
                 art = {'@context': 'https://schema.org', '@type': 'Article', 'headline': title, 'description': L.t(f'{k}.zapowiedz'),
@@ -442,6 +450,8 @@ def build(langs):
                        'publisher': {'@type': 'Organization', '@id': ORG_ID, 'name': 'ERVOY',
                                      'logo': {'@type': 'ImageObject', 'url': SITE + '/apple-touch-icon.png'}},
                        'mainEntityOfPage': SITE + L.url(k)}
+                if L.d.get(f'{k}.slowa'):
+                    art['keywords'] = L.d[f'{k}.slowa']
                 if iso_updated(k):
                     art['datePublished'] = art['dateModified'] = iso_updated(k)
                 art_ld = json.dumps(art, ensure_ascii=False)
@@ -500,7 +510,7 @@ def build(langs):
                 og_type='website', noindex=True, nav=nav, section=None,
                 lang_links=[dict(code=c, name=ui['lang_names'][c], flag=FLAGS[c], href=L.url('home', c), current=c == code) for c in LANGS],
                 whatsapp=whatsapp, css_hash=css_hash, js_hash=js_hash, services=SERVICES, icon_wa=Markup(ICON_WA), jsonld=[],
-                dark_header=False, no_band=True, band_h2=None, band_text=None, lang=code), encoding='utf-8')
+                dark_header=False, no_band=True, band_h2=None, band_text=None, lang=code, linkedin=LINKEDIN), encoding='utf-8')
 
         if L.missing:
             print(f'[{code}] BRAK PÓL:', ', '.join(sorted(L.missing)))
@@ -521,8 +531,11 @@ def build(langs):
         digest = hashlib.sha256(page.encode('utf-8')).hexdigest()[:16]
         if lastmod.get(loc, [None])[0] != digest:
             lastmod[loc] = [digest, today]
-        alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{HREFLANG[c]}" href="{SITE + L.url(key, c)}"/>' for c in LANGS if c in built)
-        alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE + L.url(key, X_DEFAULT)}"/>'
+        alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{HREFLANG[c]}" href="{SITE + L.url(key, c)}"/>' for c in LANGS if c in built and avail(key, c))
+        if avail(key, X_DEFAULT) and alts.count('<xhtml:link') > 1:
+            alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE + L.url(key, X_DEFAULT)}"/>'
+        else:
+            alts = ''
         urls.append(f'<url><loc>{loc}</loc><lastmod>{lastmod[loc][1]}</lastmod>{alts}</url>')
     lm_path.write_text(json.dumps(dict(sorted(lastmod.items())), indent=0, ensure_ascii=False) + '\n', encoding='utf-8')
     (OUT / 'llms.txt').write_text(llms_txt(built), encoding='utf-8')

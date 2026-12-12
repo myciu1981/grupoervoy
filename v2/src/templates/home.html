@@ -49,7 +49,7 @@
 <div class="wrap">
 <div class="section-head"><h2 id="kb-h">{{ t('home.wiedza.h2') }}</h2><p class="lead">{{ t('home.wiedza.lead') }}</p></div>
 <div class="kb-cols">
-<div class="kb-col"><p class="label">{{ t('home.wiedza.kol1') }}</p><a href="{{ url('art.1') }}"><h3>{{ t('art.1.tytul') }}</h3></a><p>{{ t('art.1.zapowiedz') }}</p><a class="more" href="{{ url('art.1') }}">{{ ui.more }} →</a></div>
+<div class="kb-col"><p class="label">{{ t('home.wiedza.kol1') }}</p><a href="{{ url(lead_art) }}"><h3>{{ t(lead_art ~ '.tytul') }}</h3></a><p>{{ t(lead_art ~ '.zapowiedz') }}</p><a class="more" href="{{ url(lead_art) }}">{{ ui.more }} →</a></div>
 <div class="kb-col"><p class="label">{{ t('home.wiedza.kol2') }}</p><a href="{{ url('akt.1') }}"><h3>{{ t('akt.1.tytul') }}</h3></a><p>{{ t('akt.1.zapowiedz') }}</p><a class="more" href="{{ url('akt.1') }}">{{ ui.more }} →</a></div>
 <div class="kb-col"><p class="label">{{ t('home.wiedza.kol3') }}</p>
 <ul class="next-fairs">{% for f in next_fairs %}<li><span class="d">{{ f.d1 }} {{ f.d2 }}</span><a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.name }}</a><span class="w">{{ f.city }}</span></li>{% endfor %}</ul>

@@ -5,6 +5,7 @@
 - Address: Cambridge 103, 64349 Monterrey, N.L., Mexico
 - Email: info@ervoy.mx
 - Contact: https://ervoy.mx/en/contact/
+- LinkedIn: https://www.linkedin.com/company/ervoy/
 - Company: ERVOY is a brand of GRUPO VOES, S.A. de C.V. (Monterrey, Mexico)
 - Sister brands in GRUPO VOES: Simple Made Blinds Mexico (https://simplemadeblinds.mx), Polaca Foods (https://polacafoods.lat)
 - Languages of this site: Polish (default, https://ervoy.mx/), Spanish (https://ervoy.mx/es/), English (https://ervoy.mx/en/)
@@ -51,12 +52,13 @@
 
 ## Polski
 
-- [Eksport do Meksyku dla firm z Europy | ERVOY](https://ervoy.mx/): Pomagamy europejskim producentom wejść na rynek meksykański: badanie rynku, normy meksykańskie NOM, etykiety, import i dystrybutorzy. Bezpłatna konsultacja.
+- [Eksport do Meksyku dla firm z Europy | ERVOY](https://ervoy.mx/): Pomagamy europejskim producentom w eksporcie do Meksyku: badanie rynku, normy meksykańskie NOM, etykiety, import i dystrybutorzy. Bezpłatna konsultacja.
 - [Badanie rynku i strategia](https://ervoy.mx/uslugi/badanie-rynku/)
 - [Przygotowanie produktu do sprzedaży w Meksyku](https://ervoy.mx/uslugi/przygotowanie-produktu/)
 - [Twój lokalny partner w Meksyku](https://ervoy.mx/uslugi/reprezentacja/)
 - [Import i logistyka](https://ervoy.mx/uslugi/import-i-logistyka/)
 - [Dystrybutorzy i rozwój sprzedaży](https://ervoy.mx/uslugi/dystrybutorzy/)
 - [Targi i promocja](https://ervoy.mx/uslugi/targi-i-promocja/)
+- [Eksport do Meksyku: co przygotować przed pierwszą wysyłką](https://ervoy.mx/baza-wiedzy/eksport-do-meksyku/): Co przygotować przed eksportem do Meksyku: kod taryfowy, normy meksykańskie NOM, importer, etykieta, cena po odprawie i dokumenty. Na końcu lista do odhaczenia.
 - [Baza wiedzy](https://ervoy.mx/baza-wiedzy/)
 - [Kontakt](https://ervoy.mx/kontakt/)

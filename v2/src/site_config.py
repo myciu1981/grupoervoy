@@ -30,6 +30,7 @@ ROUTES = {
     'art.5':     {'pl': 'baza-wiedzy/pochodzenie-i-clo/', 'es': 'conocimiento/origen-y-aranceles/', 'en': 'knowledge/origin-and-duties/'},
     'art.6':     {'pl': 'baza-wiedzy/etykieta-zywnosci/', 'es': 'conocimiento/etiquetado-de-alimentos/', 'en': 'knowledge/food-labelling/'},
     'art.7':     {'pl': 'baza-wiedzy/posiadacz-certyfikatu-nom/', 'es': 'conocimiento/titular-del-certificado-nom/', 'en': 'knowledge/nom-certificate-holder/'},
+    'art.8':     {'pl': 'baza-wiedzy/eksport-do-meksyku/', 'es': 'conocimiento/exportar-a-mexico/', 'en': 'knowledge/exporting-to-mexico/'},
     'akt.1':     {'pl': 'baza-wiedzy/zmiany-celne-2026/', 'es': 'conocimiento/reforma-aduanera-2026/', 'en': 'knowledge/customs-reform-2026/'},
     'zas.targi': {'pl': 'baza-wiedzy/targi/', 'es': 'conocimiento/ferias/', 'en': 'knowledge/trade-shows/'},
     'zas.slownik': {'pl': 'baza-wiedzy/slownik/', 'es': 'conocimiento/glosario/', 'en': 'knowledge/glossary/'},
@@ -39,10 +40,27 @@ ROUTES = {
     'polityka':  {'pl': 'polityka-prywatnosci/', 'es': 'aviso-de-privacidad/', 'en': 'privacy/'},
 }
 
-ARTICLES = ['art.1', 'art.2', 'art.3', 'art.4', 'art.5', 'art.6', 'art.7']
+ARTICLES = ['art.8', 'art.1', 'art.2', 'art.3', 'art.4', 'art.5', 'art.6', 'art.7']
 UPDATES = ['akt.1']
+# strony tylko w wybranych językach (art.8 pisany pod polskiego eksportera: VAT 0%, IE-599, EORI).
+# Przełącznik języka prowadzi wtedy do bazy wiedzy w danym języku, hreflang i sitemap pomijają brakujące wersje.
+ONLY_LANGS = {'art.8': ('pl',)}
+
+# schema.org Organization.knowsAbout - tematy, o których firma pisze i w których pracuje
+KNOWS_ABOUT = {
+    'pl': ['eksport do Meksyku', 'eksport z Polski do Meksyku', 'rynek meksykański', 'normy meksykańskie NOM',
+           'etykiety w Meksyku', 'import do Meksyku', 'kod taryfowy', 'dystrybutorzy w Meksyku', 'targi w Meksyku'],
+    'es': ['exportación de Europa a México', 'importación a México', 'normas oficiales mexicanas NOM', 'etiquetado',
+           'fracción arancelaria', 'distribuidores en México', 'ferias en México', 'productos europeos en México'],
+    'en': ['exporting to Mexico', 'Mexican market entry', 'Mexican NOM standards', 'labelling in Mexico',
+           'import to Mexico', 'tariff classification', 'distributors in Mexico', 'trade shows in Mexico'],
+}
+
 RESOURCES = ['zas.targi', 'zas.slownik']
 SERVICES = ['u1', 'u2', 'u3', 'u4', 'u5', 'u6']
+
+# profil firmy w LinkedIn (stopka, schema.org sameAs, llms.txt)
+LINKEDIN = 'https://www.linkedin.com/company/ervoy/'
 
 WHATSAPP = {'pl': 'kontakt.osoba1', 'es': 'kontakt.osoba2', 'en': 'kontakt.osoba2'}
 
